@@ -1,0 +1,91 @@
+// figma node: 3:38 4 (14 variants; Variant15 removed)
+import React from "react";
+import { SculptureWave } from "./SculptureWave.jsx";
+import { SculpturePanel } from "./SculpturePanel.jsx";
+import { WaveStrip } from "./WaveStrip.jsx";
+
+// figma: фон.fig → component set "4" (15 variants), 1920×1080
+const C = { green: "#00C573", dark: "#023932", light: "#EBEFF3", white: "#FFFFFF" };
+const GRAD = "linear-gradient(40.348deg, rgb(0,43,49) 19.01%, rgb(0,197,115) 40.74%, rgb(8,72,60) 90.52%)";
+const SHADE = "linear-gradient(49.574deg, rgba(4,25,19,0.16) 24.99%, rgb(4,25,19) 78.37%)";
+const PHOTO_SHADE = "linear-gradient(224.666deg, rgba(0,0,0,0) -9.23%, rgb(0,7,6) 96.83%)";
+const PANEL_SHADE = "linear-gradient(213.303deg, rgba(2,57,50,0) 6.77%, rgb(2,57,50) 87.26%)";
+const RAIL = "M 40 672 C 40 695.156 56.397 714.481 78.214 719 L 1924.5 719 L 1924.5 721 L 78.214 721 C 56.397 725.519 40 744.844 40 768 L 40 1080 L 0 1080 L 0 0 L 40 0 L 40 672 Z";
+const STAR = "M 48 96 C 48 69.49 26.51 48 0 48 C 26.51 48 48 26.51 48 0 C 48 26.51 69.49 48 96 48 C 69.49 48 48 69.49 48 96 Z";
+
+const abs = (s) => ({ position: "absolute", ...s });
+const Grad = ({ left = -348.413, top = -365.627, transform }) => (
+  <div style={abs({ left, top, width: 2558.919, height: 1739.146, background: GRAD, transform, transformOrigin: "0 0" })} />
+);
+const Shade = ({ transform = "matrix(-1,0,0,1,2339.901,-364.016)", left = 0, top = 0 }) => (
+  <div style={abs({ left, top, width: 3091.814, height: 1737.535, background: SHADE, transform, transformOrigin: "0 0" })} />
+);
+const Img = ({ k, box, bg, flipX }) => (
+  <div style={abs({ ...box, overflow: "hidden", transformOrigin: "0 0" })}>
+    <div className={"krok-bg-" + k} style={abs({ inset: 0, backgroundRepeat: "no-repeat", ...bg, transform: flipX ? "scaleX(-1)" : undefined })} />
+  </div>
+);
+const Rail = ({ flip }) => (
+  <svg width={1924.5} height={1080} viewBox="0 0 1924.5 1080" style={abs({ left: 0, top: 0, transform: flip ? "matrix(1,0,0,-1,0,1080)" : undefined, transformOrigin: "0 0" })}>
+    <path d={RAIL} fill={C.green} />
+  </svg>
+);
+const Rect = (s) => <div style={abs(s)} />;
+const Star = ({ top }) => (
+  <svg width={96} height={96} viewBox="0 0 96 96" style={abs({ left: 1232, top })}><path d={STAR} fill={C.dark} /></svg>
+);
+// Sculptural wave image used in Variant6 / Variant9 / Variant11 / Variant12 / Variant13 / Variant14 / Variant15
+// "right": закрывающий слайд (фрейм «32») — Default crop of b986 shifted to x=800 and mirrored horizontally; the 1920×741 frame and slide edge crop it.
+const WaveRight = () => (
+  <div style={abs({ left: 800, top: 0, width: 1920, height: 741, overflow: "hidden", transform: "matrix(1,0,0,-1,0,741)", transformOrigin: "0 0" })}>
+    <div className="krok-bg-b986" style={abs({ left: (1920 - 2231.96) * 0.6741, top: (741 - 1250.88) * 0.83341, width: 2231.96, height: 1250.88, backgroundSize: "100% 100%", backgroundRepeat: "no-repeat", transform: "scaleX(-1)" })} />
+  </div>
+);
+const WaveTop = ({ variant = "Default" }) => variant === "right" ? <WaveRight /> : <SculptureWave variant={variant} style={abs({ left: 0, top: 0 })} />;
+const Strip = ({ top }) => <WaveStrip variant="Variant7" style={abs({ left: 0, top })} />;
+const WavePanel = ({ left, top, width, height, variant = "Variant2" }) => (
+  <div style={abs({ left, top, width, height, overflow: "hidden" })}>
+    <SculpturePanel variant={variant} style={{ transform: `scale(${width / 1280},${height / 1080})`, transformOrigin: "0 0" }} />
+  </div>
+);
+
+const V = {
+  Default: { bg: C.green, layers: () => <><Grad /><Shade /><Rail /></> },
+  Variant2: { bg: C.green, layers: () => <><Grad /><Shade /><Rail flip /></> },
+  Variant3: { bg: C.green, layers: () => <><Img k="f655" box={{ left: -4, top: 0, width: 1928, height: 1080 }} bg={{ backgroundPosition: "center", backgroundSize: "cover" }} /><Rect left={0} top={0} width={1920} height={1080} background={PHOTO_SHADE} /><Rail flip /></> },
+  Variant4: { bg: C.green, layers: () => <><Img k="a9dc" box={{ left: -4, top: 0, width: 1928, height: 1080 }} bg={{ backgroundPosition: "center", backgroundSize: "cover" }} /><Rect left={0} top={0} width={1920} height={1080} background={PHOTO_SHADE} /><Rail /></> },
+  Variant5: { bg: C.green, layers: () => <><Img k="d55e" box={{ left: -4, top: 0, width: 1928, height: 1080 }} bg={{ backgroundPosition: "50% 0%", backgroundSize: "115.194% 75.093%" }} /><Rect left={0} top={720} width={1920} height={360} background={C.light} /><Rail /></> },
+  Variant6: { bg: C.green, layers: (o) => <><Grad /><Shade /><WaveTop variant={o.wave} /><Rect left={0} top={720} width={1920} height={360} background={C.light} /><Rail /></> },
+  Variant7: { bg: C.dark, layers: () => null },
+  Variant8: { bg: C.light, layers: () => null },
+  Variant9: { bg: C.light, layers: () => (
+    <div style={abs({ left: 0, top: 0, width: 1280, height: 1080, overflow: "hidden", borderRadius: "0px 48px 48px 0px" })}>
+      <Grad left={-928.499} top={-330} /><Shade transform="matrix(-1,0,0,1,1759.814,-328.390)" /><WavePanel variant="Variant2" left={0} top={0} width={1280} height={1080} />
+      <Rect left={0} top={0} width={1280} height={1080} background={PANEL_SHADE} />
+    </div>) },
+  Variant10: { bg: C.white, layers: () => <>
+    <div style={abs({ left: 0, top: 0, width: 640, height: 1080, overflow: "hidden", transform: "matrix(-1,0,0,1,1920,0)", transformOrigin: "0 0" })}>
+      <Img k="0188" box={{ left: 0, top: 0, width: 652, height: 1163, transform: "matrix(-1,0,0,1,653,-49)" }} bg={{ backgroundPosition: "center", backgroundSize: "cover" }} />
+    </div><Star top={-48} /><Star top={1032} /></> },
+  Variant11: { bg: C.light, layers: (o) => (
+    <div style={abs({ left: 0, top: 0, width: 730, height: 1080, overflow: "hidden", borderRadius: "0px 48px 48px 0px", transform: "matrix(-1,0,0,1,2010,0)", transformOrigin: "0 0" })}>
+      <Grad left={0} top={0} transform="matrix(-1,0,0,1,1962,-330)" /><Shade left={-32.814} top={-306} transform="none" />{o.sculpture && <WavePanel left={-316} top={-35} width={1362} height={1149} />}
+    </div>) },
+  Variant12: { bg: C.light, layers: () => (
+    <div style={abs({ left: 0, top: 0, width: 1280, height: 1080, overflow: "hidden", borderRadius: "0px 48px 0px 0px" })}>
+      <Grad left={-928.499} top={-330} /><Shade transform="matrix(-1,0,0,1,1759.814,-328.390)" /><WavePanel left={0} top={0} width={1280} height={1080} />
+    </div>) },
+  Variant13: { bg: C.green, layers: () => <><Grad top={-802} /><Shade /><Rect left={0} top={359} width={1920} height={721} background={C.light} /><Rail flip /><Strip top={0} /></> },
+  Variant14: { bg: C.green, layers: () => <><Grad top={-586} /><Shade /><Rect left={0} top={0} width={1920} height={721} background={C.light} /><Rail /><Strip top={721} /></> },
+};
+
+export function SlideBackground({ variant = "Default", sculpture = true, wave = "Default", children, className, style }) {
+  const v = V[variant] || V.Default;
+  return (
+    <div className={className} style={{ position: "relative", width: 1920, height: 1080, overflow: "hidden", backgroundColor: v.bg, ...style }}>
+      {v.layers({ sculpture, wave })}
+      {children != null && <div style={{ position: "absolute", inset: 0 }}>{children}</div>}
+    </div>
+  );
+}
+export default SlideBackground;

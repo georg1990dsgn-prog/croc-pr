@@ -1,0 +1,19 @@
+<!-- @dsCard group="Компоненты" viewport="1376x520" name="Ряды логотипов" subtitle="LogoRow · ряд и ряд с разделителем" -->
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../styles.css">
+<style>html,body{background:#fff}body{margin:0;color:var(--krok-dark-green)}*{box-sizing:border-box}a{color:var(--krok-dark-green)}a:hover{color:var(--krok-iconic-green)}</style>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script>
+</head><body><div id="root"></div>
+<script type="text/babel">
+const {LogoRow}=window.DesignSystem_d74569;
+const L=({t})=><span style={{fontFamily:"var(--font-normal)",fontSize:18,lineHeight:1.2,color:"var(--krok-ink-muted)"}}>{t}</span>;
+function App(){return(<main style={{padding:80,display:"flex",flexDirection:"column",gap:48}}>
+<div style={{display:"flex",flexDirection:"column",gap:24}}><LogoRow property1="frame 2087327160"/><L t="LogoRow · frame 2087327160"/></div>
+<div style={{display:"flex",flexDirection:"column",gap:24}}><div style={{width:1136,display:"flex",flexDirection:"column",gap:40}}><LogoRow property1="frame 2087327161" style={{width:1136}}/><LogoRow property1="frame 2087327161" style={{width:1136}}/></div><L t="LogoRow · frame 2087327161 (стопка, gap 40)"/></div>
+</main>);}
+ReactDOM.createRoot(document.getElementById("root")).render(<App/>);
+</script></body></html>

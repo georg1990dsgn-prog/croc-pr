@@ -1,0 +1,28 @@
+<!-- @dsCard group="Компоненты" viewport="1920x900" name="Логотипы" subtitle="Логотипы партнёров · ClientLogo" -->
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../styles.css">
+<style>html,body{background:#fff}body{margin:0;color:var(--krok-dark-green)}*{box-sizing:border-box}a{color:var(--krok-dark-green)}a:hover{color:var(--krok-iconic-green)}</style>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script>
+</head><body><div id="root"></div>
+<script type="text/babel">
+const DS = window.DesignSystem_d74569;
+const Frame=({children})=><div style={{alignSelf:"flex-start",outline:"2px dashed #7B61FF",outlineOffset:4,lineHeight:0}}>{children}</div>;
+const Item=({C,p,label})=>(<div style={{display:"flex",flexDirection:"column",gap:24}}><Frame><C {...p}/></Frame><span style={{fontFamily:"var(--font-normal)",fontSize:18,lineHeight:1.2,color:"var(--krok-ink-muted)"}}>{label}</span></div>);
+const Head=({t})=><span style={{fontFamily:"var(--font-wide)",fontWeight:500,fontSize:32,lineHeight:1.2,color:"var(--krok-dark-green)"}}>{t}</span>;
+const Row=({children})=><div style={{display:"flex",flexWrap:"wrap",gap:48,alignItems:"flex-start"}}>{children}</div>;
+const sets=[
+  ["Логотипы", [["ClientLogo",["inferit 1","kraftway","звезда","инферит","raidix","норси-транс","гравитон"]]]],
+];
+function App(){
+  return (<main style={{width:1920,padding:80,display:"flex",flexDirection:"column",gap:64}}>
+    {sets.map(([t,list])=>(<section key={t} style={{display:"flex",flexDirection:"column",gap:32}}><Head t={t}/><Row>
+      {list.flatMap(([n,vs])=>vs.map(v=><Item key={n+v} C={DS[n]} p={v?{property1:v}:{}} label={n+(v?" · "+v:"")}/>))}
+    </Row></section>))}
+  </main>);
+}
+ReactDOM.createRoot(document.getElementById("root")).render(<App/>);
+</script></body></html>

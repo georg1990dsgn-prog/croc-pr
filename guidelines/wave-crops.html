@@ -1,0 +1,35 @@
+<!-- @dsCard group="Компоненты" viewport="1920x1900" name="Изображения-волны" subtitle="SculptureColumn · SculptureWave · SculpturePanel · WaveStrip" -->
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../styles.css">
+<style>body{margin:0;background:#fff;color:var(--krok-dark-green)}*{box-sizing:border-box}a{color:var(--krok-dark-green)}a:hover{color:var(--krok-iconic-green)}</style>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../_ds_bundle.js"></script>
+</head><body><div id="root"></div>
+<script type="text/babel">
+const { SculptureColumn, SculptureWave, SculpturePanel, WaveStrip } = window.DesignSystem_d74569;
+const S = 0.3;
+function App(){
+  return (
+    <main style={{width:1920,padding:80,display:"flex",flexDirection:"column",gap:64}}>
+      <div style={{display:"flex",flexDirection:"column",gap:32}}>
+        <div style={{height:2,background:"var(--krok-dark-green)"}}></div>
+        <span style={{fontFamily:"var(--font-wide)",fontWeight:500,fontSize:72,lineHeight:1.2}}>Изображения-волны</span>
+      </div>
+      <div style={{display:"grid",gridTemplateColumns:"repeat(3,576px)",gap:"48px 32px",alignItems:"start"}}>
+        {[[SculptureColumn,"SculptureColumn",["Default","Variant2","Variant3"],963,1081],[SculptureWave,"SculptureWave",["Default","Variant2","Variant3"],1920,741],[SculpturePanel,"SculpturePanel",["Default","Variant2","Variant3"],1280,1080],[WaveStrip,"WaveStrip",["Variant4","Variant7","Variant8"],1920,359]].flatMap(([C,nm,vs,w,h]) => vs.map(v => (
+          <div key={nm+v} style={{display:"flex",flexDirection:"column",gap:16}}>
+            <div style={{width:576,height:h*576/w,overflow:"hidden"}}>
+              <C variant={v} style={{transform:`scale(${576/w})`,transformOrigin:"0 0"}} />
+            </div>
+            <span style={{fontFamily:"var(--font-wide)",fontWeight:500,fontSize:24,lineHeight:1.2}}>{nm} · {v}</span>
+          </div>
+        )))}
+      </div>
+    </main>
+  );
+}
+ReactDOM.createRoot(document.getElementById("root")).render(<App/>);
+</script></body></html>

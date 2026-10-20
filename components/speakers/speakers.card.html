@@ -1,0 +1,68 @@
+<!-- @dsCard group="Компоненты" viewport="1920x3500" name="Спикеры" subtitle="SpeakerCard · SpeakerPhoto · SpeakerPortrait" -->
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../styles.css">
+<style>html,body{background:#fff}body{margin:0;min-height:100vh;color:var(--krok-dark-green)}*{box-sizing:border-box}a{color:var(--krok-dark-green)}a:hover{color:var(--krok-iconic-green)}</style>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script>
+</head><body><div id="root"></div>
+<script type="text/babel">
+const { SpeakerPortrait, SpeakerPhoto, SpeakerCard } = window.DesignSystem_d74569;
+const Frame=({children})=><div style={{alignSelf:"flex-start",outline:"2px dashed #7B61FF",outlineOffset:4,lineHeight:0}}>{children}</div>;
+function App(){
+  return (
+    <main style={{width:1920,padding:80,display:"flex",flexDirection:"column",gap:64}}>
+      <div style={{display:"flex",gap:64,alignItems:"flex-start"}}>
+        {[["frame 2087327245","спикер_1"],["variant3","спикер_3"],["frame 2087327247","спикер_2"]].map(([v,s]) => (
+          <div key={v} style={{display:"flex",flexDirection:"column",gap:24}}>
+            <Frame><SpeakerCard property1={v} speaker={s} /></Frame>
+            <span style={{fontFamily:"var(--font-normal)",fontSize:18,lineHeight:1.2,color:"var(--krok-ink-muted)"}}>SpeakerCard · {v}</span>
+          </div>
+        ))}
+      </div>
+      <div style={{display:"flex",flexDirection:"column",gap:24,alignItems:"flex-start"}}>
+        <Frame><SpeakerCard property1="frame 4" speaker="спикер_2" /></Frame>
+        <span style={{fontFamily:"var(--font-normal)",fontSize:18,lineHeight:1.2,color:"var(--krok-ink-muted)"}}>SpeakerCard · frame 4</span>
+      </div>
+      <div style={{display:"flex",flexDirection:"column",gap:24}}>
+        <span style={{fontFamily:"var(--font-wide)",fontWeight:500,fontSize:32,lineHeight:1.2}}>Нет фото спикера</span>
+        <div style={{display:"flex",gap:64,alignItems:"flex-start"}}>
+          {["frame 2087327245","variant3","frame 2087327247"].map(v => (
+            <div key={v} style={{display:"flex",flexDirection:"column",gap:24}}>
+              <Frame><SpeakerCard property1={v} /></Frame>
+              <span style={{fontFamily:"var(--font-normal)",fontSize:18,lineHeight:1.2,color:"var(--krok-ink-muted)"}}>SpeakerCard · {v} · без photo</span>
+            </div>
+          ))}
+        </div>
+        <div style={{display:"flex",gap:64,alignItems:"flex-end"}}>
+          {["frame 2087327244","variant3","mask group"].map(v => (
+            <div key={v} style={{display:"flex",flexDirection:"column",gap:24}}>
+              <Frame><SpeakerPhoto property1={v} /></Frame>
+              <span style={{fontFamily:"var(--font-normal)",fontSize:18,lineHeight:1.2,color:"var(--krok-ink-muted)"}}>SpeakerPhoto · {v} · без photo</span>
+            </div>
+          ))}
+        </div>
+      </div>
+      <div style={{display:"flex",gap:64,alignItems:"flex-end"}}>
+        {[["frame 2087327244","спикер_1"],["variant3","спикер_3"],["mask group","спикер_2"]].map(([v,s]) => (
+          <div key={v} style={{display:"flex",flexDirection:"column",gap:24}}>
+            <Frame><SpeakerPhoto property1={v} speaker={s} /></Frame>
+            <span style={{fontFamily:"var(--font-wide)",fontWeight:500,fontSize:24,lineHeight:1.2}}>{v}</span>
+          </div>
+        ))}
+      </div>
+      <div style={{display:"flex",gap:64,alignItems:"flex-end"}}>
+      {["спикер_1","спикер_2","спикер_3"].map(v => (
+        <div key={v} style={{display:"flex",flexDirection:"column",gap:24}}>
+          <Frame><SpeakerPortrait property1={v} /></Frame>
+          <span style={{fontFamily:"var(--font-wide)",fontWeight:500,fontSize:24,lineHeight:1.2}}>{v}</span>
+        </div>
+      ))}
+      </div>
+    </main>
+  );
+}
+ReactDOM.createRoot(document.getElementById("root")).render(<App/>);
+</script></body></html>

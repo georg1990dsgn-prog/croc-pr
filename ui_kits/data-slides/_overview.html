@@ -1,0 +1,14 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><title>Данные 1</title>
+<link rel="stylesheet" href="../../styles.css"><link rel="stylesheet" href="fig-assets.css">
+<style>body{margin:0;background:#fff;font-family:var(--font-normal)}a{color:var(--krok-dark-green)}a:hover{color:var(--krok-iconic-green)}
+.s{width:640px;height:360px;overflow:hidden;position:relative}.sc{width:1920px;height:1080px;transform:scale(.3333);transform-origin:0 0;position:relative}.slide{width:1920px;height:1080px;overflow:hidden;position:relative}
+.over{position:absolute;inset:0}.over>div{background:transparent!important}.over>div>div:first-child{display:none}.on-dark span{color:rgb(235,239,243)!important}</style>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script><script src="Components.bundle.js"></script>
+</head><body><div id="root" style="display:grid;grid-template-columns:repeat(2,640px);gap:8px;background:#777"></div>
+<script>
+const {SlideBackground}=window.DesignSystem_d74569;const h=React.createElement;
+const L=[[Screen,'Variant13'],[Screen2,'Variant8'],[Screen3,'Variant8'],[Screen4,'Variant7'],[Screen5,'Variant8'],[Screen6,'Variant8'],[Screen7,'Variant8']];
+ReactDOM.createRoot(document.getElementById('root')).render(L.map(([S,v],i)=>h('div',{key:i,className:'s'},h('div',{className:'sc'},h(SlideBackground,{variant:v,style:{position:'absolute',inset:0}}),i===0&&h('div',{style:{position:'absolute',left:40,top:361,width:1880,height:719,background:'var(--krok-dark-green)',borderRadius:'48px 0 0 0'}}),h('div',{className:'over'},h(S))))));
+</script></body></html>

@@ -1,0 +1,19 @@
+<!-- @dsCard group="Примеры слайдов" viewport="1920x1080" name="Реализованные проекты" subtitle="Фрейм 14 · фон Variant11 · 5 рядов LogoRow" -->
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><title>Реализованные проекты</title>
+<link rel="stylesheet" href="../../styles.css"><link rel="stylesheet" href="../../components/logo-rows/fig-assets.css"><link rel="stylesheet" href="../../components/cards/fig-assets.css">
+<style>body{margin:0;background:#fff;font-family:var(--font-normal)}a{color:var(--krok-dark-green)}a:hover{color:var(--krok-iconic-green)}
+.slide{width:1920px;height:1080px;overflow:hidden;position:relative;background:var(--krok-iconic-green)}</style>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script>
+</head><body><div id="root" class="slide" data-screen-label="Реализованные проекты"></div>
+<script>
+const {SlideBackground,LogoRow,ClientLogo}=window.DesignSystem_d74569;const h=React.createElement;
+const Alt=()=>h('div',{style:{width:1136,height:85,display:'flex',flexDirection:'column',gap:40,flexShrink:0}},h('div',{style:{width:1119,height:45,display:'flex',flexDirection:'row',gap:33,alignItems:'center'}},['норси-транс','гравитон','звезда','инферит'].map(p=>h(ClientLogo,{key:p,property1:p}))),h('div',{style:{height:1,alignSelf:'stretch',background:'rgb(0,197,115)'}}));
+const rows=[0,1,0,1,0];
+ReactDOM.createRoot(document.getElementById('root')).render([
+h(SlideBackground,{key:'bg',variant:'Variant11',style:{position:'absolute',left:0,top:0,width:1920,height:1080}}),
+h('span',{key:'t',style:{position:'absolute',left:80,top:80,fontFamily:'var(--font-wide)',fontWeight:500,fontSize:72,lineHeight:1.2,whiteSpace:'nowrap',color:'rgb(8,44,49)'}},'Реализованные проекты'),
+h('div',{key:'l',style:{position:'absolute',left:80,top:415,width:1136,height:585,display:'flex',flexDirection:'column',gap:40}},rows.map((a,i)=>a?h(Alt,{key:i}):h(LogoRow,{key:i,property1:'frame 2087327161',style:{position:'relative',height:85,flexShrink:0,alignSelf:'stretch'}})))
+]);
+</script></body></html>

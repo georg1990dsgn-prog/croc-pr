@@ -1,0 +1,409 @@
+{
+  "plugins": [
+    "react",
+    "import"
+  ],
+  "rules": {
+    "react/forbid-elements": [
+      "warn",
+      {
+        "forbid": []
+      }
+    ],
+    "no-restricted-imports": [
+      "warn",
+      {
+        "patterns": [
+          {
+            "group": [
+              "components/backgrounds/**",
+              "components/cards/**",
+              "components/logo-rows/**",
+              "components/speakers/**",
+              "components/tables/**"
+            ],
+            "message": "Import design-system components from 'index.js', not component internals."
+          }
+        ]
+      }
+    ],
+    "no-restricted-syntax": [
+      "warn",
+      {
+        "selector": "Literal[value=/#[0-9a-fA-F]{3,8}\\b/]",
+        "message": "Raw hex color — use a design-system color token via var()."
+      },
+      {
+        "selector": "Literal[value=/\\b\\d+px\\b/]",
+        "message": "Raw px value — use a design-system spacing token via var()."
+      },
+      {
+        "selector": "Literal[value=/font-family\\s*:\\s*(?!['\\\"]?(?:CoFo Weather 20240219 Normal|CoFo Weather 20240219 Wide Medium))/i]",
+        "message": "Font not provided by the design system. Available: CoFo Weather 20240219 Normal, CoFo Weather 20240219 Wide Medium."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='BigNumber'] > JSXAttribute > JSXIdentifier[name!=/^(?:className|style|property1|text1|text2|text3|key|ref|className|style|children)$/]",
+        "message": "<BigNumber> doesn't accept that prop. Declared props: className, style, property1, text1, text2, text3."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='BigNumber'] > JSXAttribute[name.name='property1'] > Literal[value!=/^(?:frame 2087327174|variant2|frame 2087327169|variant4|variant5|variant6)$/]",
+        "message": "<BigNumber> property1 must be one of 'frame 2087327174' | 'variant2' | 'frame 2087327169' | 'variant4' | 'variant5' | 'variant6'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='CaseCard'] > JSXAttribute > JSXIdentifier[name!=/^(?:className|style|text1|text2|key|ref|className|style|children)$/]",
+        "message": "<CaseCard> doesn't accept that prop. Declared props: className, style, text1, text2."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='CaseNumbersCard'] > JSXAttribute > JSXIdentifier[name!=/^(?:className|style|property1|text1|text2|text3|text4|key|ref|className|style|children)$/]",
+        "message": "<CaseNumbersCard> doesn't accept that prop. Declared props: className, style, property1, text1, text2, text3, text4."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='CaseNumbersCard'] > JSXAttribute[name.name='property1'] > Literal[value!=/^(?:default|variant2)$/]",
+        "message": "<CaseNumbersCard> property1 must be one of 'default' | 'variant2'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='CaseSummary'] > JSXAttribute > JSXIdentifier[name!=/^(?:className|style|property1|key|ref|className|style|children)$/]",
+        "message": "<CaseSummary> doesn't accept that prop. Declared props: className, style, property1."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='CaseSummary'] > JSXAttribute[name.name='property1'] > Literal[value!=/^(?:default|variant2)$/]",
+        "message": "<CaseSummary> property1 must be one of 'default' | 'variant2'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='ClientLogo'] > JSXAttribute > JSXIdentifier[name!=/^(?:className|style|property1|key|ref|className|style|children)$/]",
+        "message": "<ClientLogo> doesn't accept that prop. Declared props: className, style, property1."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='ClientLogo'] > JSXAttribute[name.name='property1'] > Literal[value!=/^(?:inferit 1|kraftway|звезда|инферит|raidix|норси-транс|гравитон)$/]",
+        "message": "<ClientLogo> property1 must be one of 'inferit 1' | 'kraftway' | 'звезда' | 'инферит' | 'raidix' | 'норси-транс' | 'гравитон'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='DataTable'] > JSXAttribute > JSXIdentifier[name!=/^(?:className|style|property1|text1|text2|text3|text4|key|ref|className|style|children)$/]",
+        "message": "<DataTable> doesn't accept that prop. Declared props: className, style, property1, text1, text2, text3, text4."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='DataTable'] > JSXAttribute[name.name='property1'] > Literal[value!=/^(?:frame 2087327227|frame 2087327228)$/]",
+        "message": "<DataTable> property1 must be one of 'frame 2087327227' | 'frame 2087327228'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='LogoRow'] > JSXAttribute > JSXIdentifier[name!=/^(?:className|style|property1|key|ref|className|style|children)$/]",
+        "message": "<LogoRow> doesn't accept that prop. Declared props: className, style, property1."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='LogoRow'] > JSXAttribute[name.name='property1'] > Literal[value!=/^(?:frame 2087327160|frame 2087327161)$/]",
+        "message": "<LogoRow> property1 must be one of 'frame 2087327160' | 'frame 2087327161'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='NumberCaption'] > JSXAttribute > JSXIdentifier[name!=/^(?:className|style|property1|text1|key|ref|className|style|children)$/]",
+        "message": "<NumberCaption> doesn't accept that prop. Declared props: className, style, property1, text1."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='NumberCaption'] > JSXAttribute[name.name='property1'] > Literal[value!=/^(?:default|variant2)$/]",
+        "message": "<NumberCaption> property1 must be one of 'default' | 'variant2'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='ProjectExperience'] > JSXAttribute > JSXIdentifier[name!=/^(?:className|style|text1|key|ref|className|style|children)$/]",
+        "message": "<ProjectExperience> doesn't accept that prop. Declared props: className, style, text1."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='ResultItem'] > JSXAttribute > JSXIdentifier[name!=/^(?:className|style|text1|key|ref|className|style|children)$/]",
+        "message": "<ResultItem> doesn't accept that prop. Declared props: className, style, text1."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='ResultsCard'] > JSXAttribute > JSXIdentifier[name!=/^(?:className|style|property1|text1|text2|text3|text4|key|ref|className|style|children)$/]",
+        "message": "<ResultsCard> doesn't accept that prop. Declared props: className, style, property1, text1, text2, text3, text4."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='ResultsCard'] > JSXAttribute[name.name='property1'] > Literal[value!=/^(?:frame 2087327139|frame 2087327140)$/]",
+        "message": "<ResultsCard> property1 must be one of 'frame 2087327139' | 'frame 2087327140'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='ResultsPair'] > JSXAttribute > JSXIdentifier[name!=/^(?:className|style|key|ref|className|style|children)$/]",
+        "message": "<ResultsPair> doesn't accept that prop. Declared props: className, style."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='SculptureColumn'] > JSXAttribute > JSXIdentifier[name!=/^(?:variant|className|style|key|ref|className|style|children)$/]",
+        "message": "<SculptureColumn> doesn't accept that prop. Declared props: variant, className, style."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='SculptureColumn'] > JSXAttribute[name.name='variant'] > Literal[value!=/^(?:Default|Variant2|Variant3)$/]",
+        "message": "<SculptureColumn> variant must be one of 'Default' | 'Variant2' | 'Variant3'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='SculpturePanel'] > JSXAttribute > JSXIdentifier[name!=/^(?:variant|className|style|key|ref|className|style|children)$/]",
+        "message": "<SculpturePanel> doesn't accept that prop. Declared props: variant, className, style."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='SculpturePanel'] > JSXAttribute[name.name='variant'] > Literal[value!=/^(?:Default|Variant2|Variant3)$/]",
+        "message": "<SculpturePanel> variant must be one of 'Default' | 'Variant2' | 'Variant3'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='SculptureWave'] > JSXAttribute > JSXIdentifier[name!=/^(?:variant|className|style|key|ref|className|style|children)$/]",
+        "message": "<SculptureWave> doesn't accept that prop. Declared props: variant, className, style."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='SculptureWave'] > JSXAttribute[name.name='variant'] > Literal[value!=/^(?:Default|Variant2|Variant3)$/]",
+        "message": "<SculptureWave> variant must be one of 'Default' | 'Variant2' | 'Variant3'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='SlideBackground'] > JSXAttribute > JSXIdentifier[name!=/^(?:variant|sculpture|wave|children|className|style|key|ref|className|style|children)$/]",
+        "message": "<SlideBackground> doesn't accept that prop. Declared props: variant, sculpture, wave, children, className, style."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='SlideBackground'] > JSXAttribute[name.name='wave'] > Literal[value!=/^(?:Default|Variant2|Variant3|right)$/]",
+        "message": "<SlideBackground> wave must be one of 'Default' | 'Variant2' | 'Variant3' | 'right'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='SpeakerCard'] > JSXAttribute > JSXIdentifier[name!=/^(?:className|style|property1|text1|text2|photo|speaker|key|ref|className|style|children)$/]",
+        "message": "<SpeakerCard> doesn't accept that prop. Declared props: className, style, property1, text1, text2, photo, speaker."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='SpeakerCard'] > JSXAttribute[name.name='property1'] > Literal[value!=/^(?:frame 2087327247|frame 2087327245|variant3|frame 4)$/]",
+        "message": "<SpeakerCard> property1 must be one of 'frame 2087327247' | 'frame 2087327245' | 'variant3' | 'frame 4'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='SpeakerCard'] > JSXAttribute[name.name='speaker'] > Literal[value!=/^(?:спикер_1|спикер_2|спикер_3)$/]",
+        "message": "<SpeakerCard> speaker must be one of 'спикер_1' | 'спикер_2' | 'спикер_3'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='SpeakerPhoto'] > JSXAttribute > JSXIdentifier[name!=/^(?:property1|photo|speaker|className|style|key|ref|className|style|children)$/]",
+        "message": "<SpeakerPhoto> doesn't accept that prop. Declared props: property1, photo, speaker, className, style."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='SpeakerPhoto'] > JSXAttribute[name.name='property1'] > Literal[value!=/^(?:mask group|frame 2087327244|variant3)$/]",
+        "message": "<SpeakerPhoto> property1 must be one of 'mask group' | 'frame 2087327244' | 'variant3'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='SpeakerPhoto'] > JSXAttribute[name.name='speaker'] > Literal[value!=/^(?:спикер_1|спикер_2|спикер_3)$/]",
+        "message": "<SpeakerPhoto> speaker must be one of 'спикер_1' | 'спикер_2' | 'спикер_3'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='SpeakerPortrait'] > JSXAttribute > JSXIdentifier[name!=/^(?:property1|className|style|key|ref|className|style|children)$/]",
+        "message": "<SpeakerPortrait> doesn't accept that prop. Declared props: property1, className, style."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='SpeakerPortrait'] > JSXAttribute[name.name='property1'] > Literal[value!=/^(?:спикер_1|спикер_2|спикер_3)$/]",
+        "message": "<SpeakerPortrait> property1 must be one of 'спикер_1' | 'спикер_2' | 'спикер_3'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Tag'] > JSXAttribute > JSXIdentifier[name!=/^(?:className|style|text1|key|ref|className|style|children)$/]",
+        "message": "<Tag> doesn't accept that prop. Declared props: className, style, text1."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='WaveStrip'] > JSXAttribute > JSXIdentifier[name!=/^(?:variant|className|style|key|ref|className|style|children)$/]",
+        "message": "<WaveStrip> doesn't accept that prop. Declared props: variant, className, style."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='WaveStrip'] > JSXAttribute[name.name='variant'] > Literal[value!=/^(?:Variant4|Variant7|Variant8)$/]",
+        "message": "<WaveStrip> variant must be one of 'Variant4' | 'Variant7' | 'Variant8'."
+      }
+    ]
+  },
+  "overrides": [
+    {
+      "files": [
+        "**/index.js"
+      ],
+      "rules": {
+        "no-restricted-imports": "off"
+      }
+    }
+  ],
+  "x-omelette": {
+    "components": {
+      "BigNumber": {
+        "replaces": []
+      },
+      "CaseCard": {
+        "replaces": []
+      },
+      "CaseNumbersCard": {
+        "replaces": []
+      },
+      "CaseSummary": {
+        "replaces": []
+      },
+      "ClientLogo": {
+        "replaces": []
+      },
+      "DataTable": {
+        "replaces": []
+      },
+      "LogoRow": {
+        "replaces": []
+      },
+      "NumberCaption": {
+        "replaces": []
+      },
+      "ProjectExperience": {
+        "replaces": []
+      },
+      "ResultItem": {
+        "replaces": []
+      },
+      "ResultsCard": {
+        "replaces": []
+      },
+      "ResultsPair": {
+        "replaces": []
+      },
+      "SculptureColumn": {
+        "replaces": []
+      },
+      "SculpturePanel": {
+        "replaces": []
+      },
+      "SculptureWave": {
+        "replaces": []
+      },
+      "SlideBackground": {
+        "replaces": []
+      },
+      "SpeakerCard": {
+        "replaces": []
+      },
+      "SpeakerPhoto": {
+        "replaces": []
+      },
+      "SpeakerPortrait": {
+        "replaces": []
+      },
+      "Tag": {
+        "replaces": []
+      },
+      "WaveStrip": {
+        "replaces": []
+      }
+    },
+    "tokens": [
+      "--accent",
+      "--accent-highlight",
+      "--border-strong",
+      "--border-subtle",
+      "--font-normal",
+      "--font-wide",
+      "--krok-black",
+      "--krok-dark-green",
+      "--krok-deep",
+      "--krok-forest",
+      "--krok-gradient-brand",
+      "--krok-gradient-green-vertical",
+      "--krok-iconic-green",
+      "--krok-ink",
+      "--krok-ink-muted",
+      "--krok-light-green",
+      "--krok-lime-accent",
+      "--krok-lime-green",
+      "--krok-line",
+      "--krok-overlay-dark",
+      "--krok-overlay-extra-01",
+      "--krok-overlay-extra-02",
+      "--krok-petrol",
+      "--krok-pure-white",
+      "--krok-white",
+      "--leading",
+      "--radius-l",
+      "--radius-m",
+      "--radius-s",
+      "--space-1",
+      "--space-10",
+      "--space-2",
+      "--space-3",
+      "--space-4",
+      "--space-5",
+      "--space-6",
+      "--space-8",
+      "--space-unit",
+      "--surface-deep",
+      "--surface-inverse",
+      "--surface-page",
+      "--surface-soft",
+      "--surface-tint",
+      "--text-accent",
+      "--text-heading",
+      "--text-muted",
+      "--text-on-dark",
+      "--text-primary",
+      "--tracking",
+      "--type-accent-104",
+      "--type-accent-80",
+      "--type-body-18",
+      "--type-body-24",
+      "--type-body-40",
+      "--type-heading-24",
+      "--type-heading-32",
+      "--type-heading-48",
+      "--type-heading-56",
+      "--type-heading-72",
+      "--weight-normal",
+      "--weight-wide"
+    ],
+    "tokenKinds": {
+      "--krok-iconic-green": "color",
+      "--krok-lime-green": "color",
+      "--krok-light-green": "color",
+      "--krok-dark-green": "color",
+      "--krok-black": "color",
+      "--krok-white": "color",
+      "--krok-lime-accent": "color",
+      "--krok-pure-white": "color",
+      "--krok-ink": "color",
+      "--krok-ink-muted": "color",
+      "--krok-line": "color",
+      "--krok-deep": "color",
+      "--krok-petrol": "color",
+      "--krok-forest": "color",
+      "--krok-gradient-brand": "color",
+      "--krok-gradient-green-vertical": "color",
+      "--krok-overlay-dark": "color",
+      "--krok-overlay-extra-01": "color",
+      "--krok-overlay-extra-02": "color",
+      "--surface-page": "color",
+      "--surface-soft": "color",
+      "--surface-tint": "color",
+      "--surface-inverse": "color",
+      "--surface-deep": "color",
+      "--text-primary": "font",
+      "--text-heading": "font",
+      "--text-muted": "font",
+      "--text-accent": "font",
+      "--text-on-dark": "font",
+      "--accent": "color",
+      "--accent-highlight": "color",
+      "--border-subtle": "color",
+      "--border-strong": "color",
+      "--font-wide": "font",
+      "--font-normal": "font",
+      "--weight-wide": "font",
+      "--weight-normal": "font",
+      "--leading": "font",
+      "--tracking": "font",
+      "--type-accent-104": "font",
+      "--type-accent-80": "font",
+      "--type-heading-72": "font",
+      "--type-heading-56": "font",
+      "--type-heading-48": "font",
+      "--type-heading-32": "font",
+      "--type-heading-24": "font",
+      "--type-body-40": "font",
+      "--type-body-24": "font",
+      "--type-body-18": "font",
+      "--space-unit": "spacing",
+      "--space-1": "spacing",
+      "--space-2": "spacing",
+      "--space-3": "spacing",
+      "--space-4": "spacing",
+      "--space-5": "spacing",
+      "--space-6": "spacing",
+      "--space-8": "spacing",
+      "--space-10": "spacing",
+      "--radius-s": "radius",
+      "--radius-m": "radius",
+      "--radius-l": "radius"
+    },
+    "fontFamilies": [
+      "CoFo Weather 20240219 Normal",
+      "CoFo Weather 20240219 Wide Medium"
+    ]
+  }
+}
