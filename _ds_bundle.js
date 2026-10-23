@@ -1,4 +1,4 @@
-/* @ds-bundle: {"format":4,"namespace":"DesignSystem_d74569","components":[{"name":"SculptureColumn","sourcePath":"components/backgrounds/SculptureColumn.jsx"},{"name":"SculpturePanel","sourcePath":"components/backgrounds/SculpturePanel.jsx"},{"name":"SculptureWave","sourcePath":"components/backgrounds/SculptureWave.jsx"},{"name":"SlideBackground","sourcePath":"components/backgrounds/SlideBackground.jsx"},{"name":"WaveStrip","sourcePath":"components/backgrounds/WaveStrip.jsx"},{"name":"BigNumber","sourcePath":"components/cards/BigNumber.jsx"},{"name":"CaseCard","sourcePath":"components/cards/CaseCard.jsx"},{"name":"CaseNumbersCard","sourcePath":"components/cards/CaseNumbersCard.jsx"},{"name":"CaseSummary","sourcePath":"components/cards/CaseSummary.jsx"},{"name":"ClientLogo","sourcePath":"components/cards/ClientLogo.jsx"},{"name":"NumberCaption","sourcePath":"components/cards/NumberCaption.jsx"},{"name":"ProjectExperience","sourcePath":"components/cards/ProjectExperience.jsx"},{"name":"ResultItem","sourcePath":"components/cards/ResultItem.jsx"},{"name":"ResultsCard","sourcePath":"components/cards/ResultsCard.jsx"},{"name":"ResultsPair","sourcePath":"components/cards/ResultsPair.jsx"},{"name":"Tag","sourcePath":"components/cards/Tag.jsx"},{"name":"LogoRow","sourcePath":"components/logo-rows/LogoRow.jsx"},{"name":"SpeakerCard","sourcePath":"components/speakers/SpeakerCard.jsx"},{"name":"SpeakerPhoto","sourcePath":"components/speakers/SpeakerPhoto.jsx"},{"name":"SpeakerPortrait","sourcePath":"components/speakers/SpeakerPortrait.jsx"},{"name":"DataTable","sourcePath":"components/tables/DataTable.jsx"}],"sourceHashes":{"components/backgrounds/SculptureColumn.jsx":"273bbfdc7339","components/backgrounds/SculpturePanel.jsx":"6d22bba8449c","components/backgrounds/SculptureWave.jsx":"ab1f0e8c20e0","components/backgrounds/SlideBackground.jsx":"629158961093","components/backgrounds/WaveStrip.jsx":"a5fc8ed102a7","components/cards/BigNumber.jsx":"aff656294c7c","components/cards/CaseCard.jsx":"20c5fc1395b3","components/cards/CaseNumbersCard.jsx":"3c8beb5d013d","components/cards/CaseSummary.jsx":"50b6d5818731","components/cards/ClientLogo.jsx":"c45988d2241b","components/cards/NumberCaption.jsx":"eaa87a7aff0d","components/cards/ProjectExperience.jsx":"8158908a9814","components/cards/ResultItem.jsx":"f4c9aae5098d","components/cards/ResultsCard.jsx":"f77b248573fb","components/cards/ResultsPair.jsx":"0b8604d293dd","components/cards/Tag.jsx":"ece0e0727876","components/logo-rows/LogoRow.jsx":"a3b017477fb0","components/speakers/SpeakerCard.jsx":"000792ea594f","components/speakers/SpeakerPhoto.jsx":"53a2ed6506ed","components/speakers/SpeakerPortrait.jsx":"17e6c1dc3bac","components/tables/DataTable.jsx":"a3139ade6c76"},"inlinedExternals":[],"unexposedExports":[]} */
+/* @ds-bundle: {"format":4,"namespace":"DesignSystem_d74569","components":[{"name":"SculptureColumn","sourcePath":"components/backgrounds/SculptureColumn.jsx"},{"name":"SculpturePanel","sourcePath":"components/backgrounds/SculpturePanel.jsx"},{"name":"SculptureWave","sourcePath":"components/backgrounds/SculptureWave.jsx"},{"name":"SlideBackground","sourcePath":"components/backgrounds/SlideBackground.jsx"},{"name":"WaveStrip","sourcePath":"components/backgrounds/WaveStrip.jsx"},{"name":"BigNumber","sourcePath":"components/cards/BigNumber.jsx"},{"name":"CaseCard","sourcePath":"components/cards/CaseCard.jsx"},{"name":"CaseNumbersCard","sourcePath":"components/cards/CaseNumbersCard.jsx"},{"name":"CaseSummary","sourcePath":"components/cards/CaseSummary.jsx"},{"name":"ClientLogo","sourcePath":"components/cards/ClientLogo.jsx"},{"name":"NumberCaption","sourcePath":"components/cards/NumberCaption.jsx"},{"name":"ProjectExperience","sourcePath":"components/cards/ProjectExperience.jsx"},{"name":"ResultItem","sourcePath":"components/cards/ResultItem.jsx"},{"name":"ResultsCard","sourcePath":"components/cards/ResultsCard.jsx"},{"name":"ResultsPair","sourcePath":"components/cards/ResultsPair.jsx"},{"name":"Tag","sourcePath":"components/cards/Tag.jsx"},{"name":"ExportGuard","sourcePath":"components/export/ExportGuard.jsx"},{"name":"LogoRow","sourcePath":"components/logo-rows/LogoRow.jsx"},{"name":"SpeakerCard","sourcePath":"components/speakers/SpeakerCard.jsx"},{"name":"SpeakerPhoto","sourcePath":"components/speakers/SpeakerPhoto.jsx"},{"name":"SpeakerPortrait","sourcePath":"components/speakers/SpeakerPortrait.jsx"},{"name":"DataTable","sourcePath":"components/tables/DataTable.jsx"}],"sourceHashes":{"assets/export-guard.js":"5c6713d5254d","components/backgrounds/SculptureColumn.jsx":"273bbfdc7339","components/backgrounds/SculpturePanel.jsx":"6d22bba8449c","components/backgrounds/SculptureWave.jsx":"ab1f0e8c20e0","components/backgrounds/SlideBackground.jsx":"f7986014443a","components/backgrounds/WaveStrip.jsx":"a5fc8ed102a7","components/cards/BigNumber.jsx":"ada2db0644d0","components/cards/CaseCard.jsx":"04b203966c16","components/cards/CaseNumbersCard.jsx":"7f615c037875","components/cards/CaseSummary.jsx":"50b6d5818731","components/cards/ClientLogo.jsx":"c45988d2241b","components/cards/NumberCaption.jsx":"d09ef6bce318","components/cards/ProjectExperience.jsx":"60fe78215c19","components/cards/ResultItem.jsx":"66fed8956934","components/cards/ResultsCard.jsx":"349925c5aaaa","components/cards/ResultsPair.jsx":"0b8604d293dd","components/cards/Tag.jsx":"ece0e0727876","components/export/ExportGuard.jsx":"eee297b45554","components/logo-rows/LogoRow.jsx":"a3b017477fb0","components/speakers/SpeakerCard.jsx":"000792ea594f","components/speakers/SpeakerPhoto.jsx":"53a2ed6506ed","components/speakers/SpeakerPortrait.jsx":"17e6c1dc3bac","components/tables/DataTable.jsx":"a3139ade6c76"},"inlinedExternals":[],"unexposedExports":[]} */
 
 (() => {
 
@@ -7,6 +7,133 @@ const __ds_ns = (window.DesignSystem_d74569 = window.DesignSystem_d74569 || {});
 const __ds_scope = {};
 
 (__ds_ns.__errors = __ds_ns.__errors || []);
+
+// assets/export-guard.js
+try { (() => {
+/* КРОК export guard: картинкой выгружаются только изображения. Подключать в <head> каждой презентации.
+   1) растр-кадр (data-om-raster) с текстом → растр переносится на сами картинки;
+   2) блок с CSS-фоном-картинкой (url) и текстом внутри → картинка выносится в отдельный слой без текста
+      (иначе экспорт снимает блок целиком вместе с текстом, и текст двоится);
+   3) эффекты, из-за которых блок с текстом уходит в растр (filter, mask, blend, backdrop), снимаются с блоков с текстом. */
+(() => {
+  if (window.krokExportCheck) return;
+  const IMG = 'img,canvas,svg,picture,video,[class*="fig-asset"]';
+  const TXT = 'span,p,h1,h2,h3,h4,h5,h6,li,ul,ol,a,button,label,td,th';
+  const hasText = el => !!el.innerText?.trim() || !!el.querySelector(TXT);
+  const bgUrl = el => /url\(/.test(getComputedStyle(el).backgroundImage);
+  const isImg = el => el.matches(IMG) || bgUrl(el);
+  const imgs = el => [...el.querySelectorAll('*')].filter(isImg).filter(n => !n.closest('svg') || n.tagName.toLowerCase() === 'svg');
+  const safeFrame = (img, root) => {
+    let n = img;
+    while (n.parentElement && n.parentElement !== root && !hasText(n.parentElement)) n = n.parentElement;
+    return n;
+  };
+  // разбить "a, b, c" по запятым верхнего уровня
+  const layers = s => {
+    const out = [];
+    let d = 0,
+      cur = '';
+    for (const ch of s) {
+      if (ch === '(') d++;
+      if (ch === ')') d--;
+      if (ch === ',' && !d) {
+        out.push(cur.trim());
+        cur = '';
+      } else cur += ch;
+    }
+    if (cur.trim()) out.push(cur.trim());
+    return out;
+  };
+  const pick = (v, i) => {
+    const l = layers(v);
+    return l[i % l.length] || '';
+  };
+  function splitBg(el) {
+    const cs = getComputedStyle(el),
+      all = layers(cs.backgroundImage);
+    const idx = all.map((l, i) => /url\(/.test(l) ? i : -1).filter(i => i >= 0);
+    const layer = document.createElement('div');
+    layer.setAttribute('data-om-raster', '');
+    layer.setAttribute('data-krok-bg-layer', '');
+    Object.assign(layer.style, {
+      position: 'absolute',
+      inset: '0',
+      pointerEvents: 'none',
+      zIndex: '0',
+      borderRadius: cs.borderRadius,
+      overflow: 'hidden',
+      backgroundImage: idx.map(i => all[i]).join(', '),
+      backgroundSize: idx.map(i => pick(cs.backgroundSize, i)).join(', '),
+      backgroundPosition: idx.map(i => pick(cs.backgroundPosition, i)).join(', '),
+      backgroundRepeat: idx.map(i => pick(cs.backgroundRepeat, i)).join(', ')
+    });
+    const rest = all.filter((_, i) => !idx.includes(i));
+    el.style.backgroundImage = rest.length ? rest.join(', ') : 'none';
+    if (cs.position === 'static') el.style.position = 'relative';
+    [...el.children].forEach(c => {
+      if (getComputedStyle(c).position === 'static') c.style.position = 'relative';
+      if (!c.style.zIndex) c.style.zIndex = '1';
+    });
+    el.prepend(layer);
+  }
+  function fix() {
+    const log = [];
+    document.querySelectorAll('[data-om-raster]').forEach(el => {
+      if (!hasText(el)) {
+        if (!isImg(el) && !imgs(el).length) {
+          el.removeAttribute('data-om-raster');
+          log.push(['без картинки — снят', el]);
+        }
+        return;
+      }
+      el.removeAttribute('data-om-raster');
+      if (bgUrl(el)) splitBg(el);
+      const targets = new Set(imgs(el).map(i => safeFrame(i, el)));
+      targets.forEach(t => t.setAttribute('data-om-raster', ''));
+      log.push(['текст в растр-кадре — растр перенесён на картинки', el]);
+    });
+    document.querySelectorAll('body *').forEach(el => {
+      if (el.hasAttribute('data-krok-bg-layer') || el.closest('svg') || !hasText(el)) return;
+      if (bgUrl(el) && !el.matches(IMG)) {
+        splitBg(el);
+        log.push(['фон-картинка под текстом — вынесена в отдельный слой', el]);
+      }
+      const cs = getComputedStyle(el);
+      if (cs.filter !== 'none' || cs.backdropFilter && cs.backdropFilter !== 'none' || cs.mixBlendMode !== 'normal' || cs.maskImage && cs.maskImage !== 'none' || cs.webkitMaskImage && cs.webkitMaskImage !== 'none') {
+        el.style.filter = 'none';
+        el.style.backdropFilter = 'none';
+        el.style.mixBlendMode = 'normal';
+        el.style.maskImage = 'none';
+        el.style.webkitMaskImage = 'none';
+        log.push(['эффект на блоке с текстом снят (иначе блок уходит в растр)', el]);
+      }
+    });
+    if (log.length) console.warn('[КРОК export-guard] исправлено:', log);
+    return log.length;
+  }
+  // проверка перед экспортом: пустой массив = можно экспортировать
+  window.krokExportCheck = () => {
+    fix();
+    return [...document.querySelectorAll('[data-om-raster]')].filter(hasText).concat([...document.querySelectorAll('body *')].filter(el => !el.hasAttribute('data-krok-bg-layer') && !el.matches(IMG) && hasText(el) && bgUrl(el)));
+  };
+  window.krokExportGuard = fix;
+  const run = () => {
+    fix();
+    new MutationObserver(m => {
+      if (m.every(r => r.target.closest?.('[data-krok-bg-layer]'))) return;
+      clearTimeout(run.t);
+      run.t = setTimeout(fix, 100);
+    }).observe(document.body, {
+      subtree: true,
+      childList: true,
+      attributes: true,
+      attributeFilter: ['data-om-raster', 'style', 'class']
+    });
+  };
+  document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', run) : run();
+  addEventListener('beforeprint', fix);
+})();
+})(); } catch (e) { __ds_ns.__errors.push({ path: "assets/export-guard.js", error: String((e && e.message) || e) }); }
 
 // components/backgrounds/SculptureColumn.jsx
 try { (() => {
@@ -479,7 +606,8 @@ const Img = ({
   k,
   box,
   bg,
-  flipX
+  flipX,
+  photo
 }) => /*#__PURE__*/React.createElement("div", {
   style: abs({
     ...box,
@@ -487,11 +615,16 @@ const Img = ({
     transformOrigin: "0 0"
   })
 }, /*#__PURE__*/React.createElement("div", {
-  className: "krok-bg-" + k,
+  className: photo ? undefined : "krok-bg-" + k,
   style: abs({
     inset: 0,
     backgroundRepeat: "no-repeat",
     ...bg,
+    ...(photo ? {
+      backgroundImage: "url(" + photo + ")",
+      backgroundSize: "cover",
+      backgroundPosition: "center"
+    } : null),
     transform: flipX ? "scaleX(-1)" : undefined
   })
 }));
@@ -561,15 +694,6 @@ const WaveTop = ({
     top: 0
   })
 });
-const Strip = ({
-  top
-}) => /*#__PURE__*/React.createElement(__ds_scope.WaveStrip, {
-  variant: "Variant7",
-  style: abs({
-    left: 0,
-    top
-  })
-});
 const WavePanel = ({
   left,
   top,
@@ -591,32 +715,76 @@ const WavePanel = ({
     transformOrigin: "0 0"
   }
 }));
+
+// Each variant = три слоя: base (фон) → image (сменная волна/фото) → over (затемнение, полосы, разделитель, звёзды).
+const FULL = {
+  left: -4,
+  top: 0,
+  width: 1928,
+  height: 1080
+};
+const COVER = {
+  backgroundPosition: "center",
+  backgroundSize: "cover"
+};
+const P9 = ch => /*#__PURE__*/React.createElement("div", {
+  style: abs({
+    left: 0,
+    top: 0,
+    width: 1280,
+    height: 1080,
+    overflow: "hidden",
+    borderRadius: "0px 48px 48px 0px"
+  })
+}, ch);
+const P11 = ch => /*#__PURE__*/React.createElement("div", {
+  style: abs({
+    left: 0,
+    top: 0,
+    width: 730,
+    height: 1080,
+    overflow: "hidden",
+    borderRadius: "0px 48px 48px 0px",
+    transform: "matrix(-1,0,0,1,2010,0)",
+    transformOrigin: "0 0"
+  })
+}, ch);
+const P12 = ch => /*#__PURE__*/React.createElement("div", {
+  style: abs({
+    left: 0,
+    top: 0,
+    width: 1280,
+    height: 1080,
+    overflow: "hidden",
+    borderRadius: "0px 48px 0px 0px"
+  })
+}, ch);
+const G9 = () => /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement(Grad, {
+  left: -928.499,
+  top: -330
+}), /*#__PURE__*/React.createElement(Shade, {
+  transform: "matrix(-1,0,0,1,1759.814,-328.390)"
+}));
 const V = {
   Default: {
     bg: C.green,
-    layers: () => /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement(Grad, null), /*#__PURE__*/React.createElement(Shade, null), /*#__PURE__*/React.createElement(Rail, null))
+    base: () => /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement(Grad, null), /*#__PURE__*/React.createElement(Shade, null), /*#__PURE__*/React.createElement(Rail, null))
   },
   Variant2: {
     bg: C.green,
-    layers: () => /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement(Grad, null), /*#__PURE__*/React.createElement(Shade, null), /*#__PURE__*/React.createElement(Rail, {
+    base: () => /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement(Grad, null), /*#__PURE__*/React.createElement(Shade, null), /*#__PURE__*/React.createElement(Rail, {
       flip: true
     }))
   },
   Variant3: {
     bg: C.green,
-    layers: () => /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement(Img, {
+    image: o => /*#__PURE__*/React.createElement(Img, {
       k: "f655",
-      box: {
-        left: -4,
-        top: 0,
-        width: 1928,
-        height: 1080
-      },
-      bg: {
-        backgroundPosition: "center",
-        backgroundSize: "cover"
-      }
-    }), /*#__PURE__*/React.createElement(Rect, {
+      photo: o.photo,
+      box: FULL,
+      bg: COVER
+    }),
+    over: () => /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement(Rect, {
       left: 0,
       top: 0,
       width: 1920,
@@ -628,19 +796,13 @@ const V = {
   },
   Variant4: {
     bg: C.green,
-    layers: () => /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement(Img, {
+    image: o => /*#__PURE__*/React.createElement(Img, {
       k: "a9dc",
-      box: {
-        left: -4,
-        top: 0,
-        width: 1928,
-        height: 1080
-      },
-      bg: {
-        backgroundPosition: "center",
-        backgroundSize: "cover"
-      }
-    }), /*#__PURE__*/React.createElement(Rect, {
+      photo: o.photo,
+      box: FULL,
+      bg: COVER
+    }),
+    over: () => /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement(Rect, {
       left: 0,
       top: 0,
       width: 1920,
@@ -650,19 +812,16 @@ const V = {
   },
   Variant5: {
     bg: C.green,
-    layers: () => /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement(Img, {
+    image: o => /*#__PURE__*/React.createElement(Img, {
       k: "d55e",
-      box: {
-        left: -4,
-        top: 0,
-        width: 1928,
-        height: 1080
-      },
+      photo: o.photo,
+      box: FULL,
       bg: {
         backgroundPosition: "50% 0%",
         backgroundSize: "115.194% 75.093%"
       }
-    }), /*#__PURE__*/React.createElement(Rect, {
+    }),
+    over: () => /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement(Rect, {
       left: 0,
       top: 720,
       width: 1920,
@@ -672,9 +831,11 @@ const V = {
   },
   Variant6: {
     bg: C.green,
-    layers: o => /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement(Grad, null), /*#__PURE__*/React.createElement(Shade, null), /*#__PURE__*/React.createElement(WaveTop, {
+    base: () => /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement(Grad, null), /*#__PURE__*/React.createElement(Shade, null)),
+    image: o => /*#__PURE__*/React.createElement(WaveTop, {
       variant: o.wave
-    }), /*#__PURE__*/React.createElement(Rect, {
+    }),
+    over: () => /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement(Rect, {
       left: 0,
       top: 720,
       width: 1920,
@@ -683,36 +844,22 @@ const V = {
     }), /*#__PURE__*/React.createElement(Rail, null))
   },
   Variant7: {
-    bg: C.dark,
-    layers: () => null
+    bg: C.dark
   },
   Variant8: {
-    bg: C.light,
-    layers: () => null
+    bg: C.light
   },
   Variant9: {
     bg: C.light,
-    layers: () => /*#__PURE__*/React.createElement("div", {
-      style: abs({
-        left: 0,
-        top: 0,
-        width: 1280,
-        height: 1080,
-        overflow: "hidden",
-        borderRadius: "0px 48px 48px 0px"
-      })
-    }, /*#__PURE__*/React.createElement(Grad, {
-      left: -928.499,
-      top: -330
-    }), /*#__PURE__*/React.createElement(Shade, {
-      transform: "matrix(-1,0,0,1,1759.814,-328.390)"
-    }), /*#__PURE__*/React.createElement(WavePanel, {
-      variant: "Variant2",
+    base: () => P9(/*#__PURE__*/React.createElement(G9, null)),
+    image: o => P9(/*#__PURE__*/React.createElement(WavePanel, {
+      variant: o.panelWave || "Variant2",
       left: 0,
       top: 0,
       width: 1280,
       height: 1080
-    }), /*#__PURE__*/React.createElement(Rect, {
+    })),
+    over: () => P9(/*#__PURE__*/React.createElement(Rect, {
       left: 0,
       top: 0,
       width: 1280,
@@ -722,7 +869,7 @@ const V = {
   },
   Variant10: {
     bg: C.white,
-    layers: () => /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("div", {
+    image: o => /*#__PURE__*/React.createElement("div", {
       style: abs({
         left: 0,
         top: 0,
@@ -734,6 +881,7 @@ const V = {
       })
     }, /*#__PURE__*/React.createElement(Img, {
       k: "0188",
+      photo: o.photo,
       box: {
         left: 0,
         top: 0,
@@ -741,11 +889,9 @@ const V = {
         height: 1163,
         transform: "matrix(-1,0,0,1,653,-49)"
       },
-      bg: {
-        backgroundPosition: "center",
-        backgroundSize: "cover"
-      }
-    })), /*#__PURE__*/React.createElement(Star, {
+      bg: COVER
+    })),
+    over: () => /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement(Star, {
       top: -48
     }), /*#__PURE__*/React.createElement(Star, {
       top: 1032
@@ -753,18 +899,7 @@ const V = {
   },
   Variant11: {
     bg: C.light,
-    layers: o => /*#__PURE__*/React.createElement("div", {
-      style: abs({
-        left: 0,
-        top: 0,
-        width: 730,
-        height: 1080,
-        overflow: "hidden",
-        borderRadius: "0px 48px 48px 0px",
-        transform: "matrix(-1,0,0,1,2010,0)",
-        transformOrigin: "0 0"
-      })
-    }, /*#__PURE__*/React.createElement(Grad, {
+    base: () => P11(/*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement(Grad, {
       left: 0,
       top: 0,
       transform: "matrix(-1,0,0,1,1962,-330)"
@@ -772,30 +907,20 @@ const V = {
       left: -32.814,
       top: -306,
       transform: "none"
-    }), o.sculpture && /*#__PURE__*/React.createElement(WavePanel, {
+    }))),
+    image: o => o.sculpture ? P11(/*#__PURE__*/React.createElement(WavePanel, {
+      variant: o.panelWave || "Variant2",
       left: -316,
       top: -35,
       width: 1362,
       height: 1149
-    }))
+    })) : null
   },
   Variant12: {
     bg: C.light,
-    layers: () => /*#__PURE__*/React.createElement("div", {
-      style: abs({
-        left: 0,
-        top: 0,
-        width: 1280,
-        height: 1080,
-        overflow: "hidden",
-        borderRadius: "0px 48px 0px 0px"
-      })
-    }, /*#__PURE__*/React.createElement(Grad, {
-      left: -928.499,
-      top: -330
-    }), /*#__PURE__*/React.createElement(Shade, {
-      transform: "matrix(-1,0,0,1,1759.814,-328.390)"
-    }), /*#__PURE__*/React.createElement(WavePanel, {
+    base: () => P12(/*#__PURE__*/React.createElement(G9, null)),
+    image: o => P12(/*#__PURE__*/React.createElement(WavePanel, {
+      variant: o.panelWave || "Variant2",
       left: 0,
       top: 0,
       width: 1280,
@@ -804,7 +929,7 @@ const V = {
   },
   Variant13: {
     bg: C.green,
-    layers: () => /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement(Grad, {
+    base: () => /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement(Grad, {
       top: -802
     }), /*#__PURE__*/React.createElement(Shade, null), /*#__PURE__*/React.createElement(Rect, {
       left: 0,
@@ -814,13 +939,18 @@ const V = {
       background: C.light
     }), /*#__PURE__*/React.createElement(Rail, {
       flip: true
-    }), /*#__PURE__*/React.createElement(Strip, {
-      top: 0
-    }))
+    })),
+    image: o => /*#__PURE__*/React.createElement(__ds_scope.WaveStrip, {
+      variant: o.strip || "Variant7",
+      style: abs({
+        left: 0,
+        top: 0
+      })
+    })
   },
   Variant14: {
     bg: C.green,
-    layers: () => /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement(Grad, {
+    base: () => /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement(Grad, {
       top: -586
     }), /*#__PURE__*/React.createElement(Shade, null), /*#__PURE__*/React.createElement(Rect, {
       left: 0,
@@ -828,20 +958,37 @@ const V = {
       width: 1920,
       height: 721,
       background: C.light
-    }), /*#__PURE__*/React.createElement(Rail, null), /*#__PURE__*/React.createElement(Strip, {
-      top: 721
-    }))
+    }), /*#__PURE__*/React.createElement(Rail, null)),
+    image: o => /*#__PURE__*/React.createElement(__ds_scope.WaveStrip, {
+      variant: o.strip || "Variant7",
+      style: abs({
+        left: 0,
+        top: 721
+      })
+    })
   }
 };
 function SlideBackground({
   variant = "Default",
   sculpture = true,
   wave = "Default",
+  panelWave,
+  strip,
+  photo,
+  layer = "all",
   children,
   className,
   style
 }) {
   const v = V[variant] || V.Default;
+  const o = {
+    sculpture,
+    wave,
+    panelWave,
+    strip,
+    photo
+  };
+  const show = k => layer === "all" || layer === k;
   return /*#__PURE__*/React.createElement("div", {
     className: className,
     style: {
@@ -849,13 +996,10 @@ function SlideBackground({
       width: 1920,
       height: 1080,
       overflow: "hidden",
-      backgroundColor: v.bg,
+      backgroundColor: show("base") ? v.bg : "transparent",
       ...style
     }
-  }, v.layers({
-    sculpture,
-    wave
-  }), children != null && /*#__PURE__*/React.createElement("div", {
+  }, show("base") && v.base && v.base(o), show("image") && v.image && v.image(o), show("over") && v.over && v.over(o), children != null && /*#__PURE__*/React.createElement("div", {
     style: {
       position: "absolute",
       inset: 0
@@ -909,7 +1053,7 @@ function BigNumber(_p = {}) {
       flexShrink: 0,
       alignSelf: "stretch"
     }
-  }, props.text2 ?? "Плановое количество пользователей SRM, \u000bв т. ч. внешние контрагенты\r"));
+  }, props.text2 ?? "Плановое количество пользователей SRM, в т. ч. внешние контрагенты\r"));
   const __body1 = () => /*#__PURE__*/React.createElement("div", {
     className: props.className,
     style: {
@@ -1593,7 +1737,7 @@ function NumberCaption(_p = {}) {
       flexShrink: 0,
       alignSelf: "stretch"
     }
-  }, props.text1 ?? "Плановое количество пользователей SRM, \u000bв т. ч. внешние контрагенты\r"));
+  }, props.text1 ?? "Плановое количество пользователей SRM, в т. ч. внешние контрагенты\r"));
   const __impls = {
     // figma: Property 1=Default
     "property1=default": __body0,
@@ -1627,34 +1771,13 @@ function ProjectExperience(_p = {}) {
       ...props.style
     }
   }, /*#__PURE__*/React.createElement("div", {
-    "data-om-raster": "",
     style: {
       position: "absolute",
       inset: 0,
-      overflow: "hidden",
-      borderRadius: "inherit"
+      borderRadius: "inherit",
+      background: "var(--krok-gradient-project)"
     }
-  }, /*#__PURE__*/React.createElement("div", {
-    style: {
-      position: "absolute",
-      left: -363,
-      top: -361,
-      width: 1728,
-      height: 1175,
-      background: "var(--krok-gradient-brand)"
-    }
-  }), /*#__PURE__*/React.createElement("div", {
-    style: {
-      position: "absolute",
-      left: 0,
-      top: 0,
-      transform: "matrix(-1,0,0,1,1106.667,-70)",
-      transformOrigin: "0 0",
-      width: 1210.667,
-      height: 680.369,
-      background: "var(--krok-overlay-dark)"
-    }
-  })), /*#__PURE__*/React.createElement("span", {
+  }), /*#__PURE__*/React.createElement("span", {
     style: {
       position: "relative",
       fontFamily: "var(--font-wide)",
@@ -1704,7 +1827,7 @@ function ResultItem(_p = {}) {
       flexShrink: 0,
       alignSelf: "stretch"
     }
-  }, props.text1 ?? "Интегрированы системы телефонии, ВКС и позиционирования \u000bмобильных устройств\r"));
+  }, props.text1 ?? "Интегрированы системы телефонии, ВКС и позиционирования мобильных устройств\r"));
 }
 Object.assign(__ds_scope, { ResultItem, __ds_default_components_cards_ResultItem_1xm8u84: ResultItem });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/cards/ResultItem.jsx", error: String((e && e.message) || e) }); }
@@ -1764,7 +1887,7 @@ function CaseCard(_p = {}) {
       flexShrink: 0,
       whiteSpace: "pre-wrap"
     }
-  }, props.text2 ?? "После ухода зарубежного вендора была реализована замена Wi-Fi инфраструктуры \u000bна складских комплексах по всей России \u000bбез остановки операционных процессов.\r\nЗа 3 недели выполнено радиообследование, радиопланирование и проектирование сети \u000bс учетом сложной складской среды: высокие стеллажи, длинные пролеты и нестабильные условия распространения сигнала.\r")), /*#__PURE__*/React.createElement("div", {
+  }, props.text2 ?? "После ухода зарубежного вендора была реализована замена Wi-Fi инфраструктуры на складских комплексах по всей России без остановки операционных процессов.\r\nЗа 3 недели выполнено радиообследование, радиопланирование и проектирование сети с учетом сложной складской среды: высокие стеллажи, длинные пролеты и нестабильные условия распространения сигнала.\r")), /*#__PURE__*/React.createElement("div", {
     style: {
       position: "relative",
       display: "flex",
@@ -1789,14 +1912,14 @@ function CaseCard(_p = {}) {
       height: 222,
       flexShrink: 0
     },
-    text1: "Развернута Wi-Fi инфраструктура \u000bна базе Maipu для складов по всей России с сегментацией доступа \u000bи сертификатной аутентификацией ТСД"
+    text1: "Развернута Wi-Fi инфраструктура на базе Maipu для складов по всей России с сегментацией доступа и сертификатной аутентификацией ТСД"
   }), /*#__PURE__*/React.createElement(__ds_scope.ResultItem, {
     style: {
       position: "relative",
       width: 426,
       flexShrink: 0
     },
-    text1: "Обеспечено стабильное покрытие \u000bи непрерывная работа терминалов сбора данных"
+    text1: "Обеспечено стабильное покрытие и непрерывная работа терминалов сбора данных"
   })));
 }
 Object.assign(__ds_scope, { CaseCard, __ds_default_components_cards_CaseCard_13bao4s: CaseCard });
@@ -2019,7 +2142,7 @@ function ResultsCard(_p = {}) {
       color: "rgb(8,44,49)",
       flexShrink: 0
     }
-  }, props.text3 ?? "Создали единую среду для экспортера, поставщиков, \u000bпорта и элеватора\r")), /*#__PURE__*/React.createElement("div", {
+  }, props.text3 ?? "Создали единую среду для экспортера, поставщиков, порта и элеватора\r")), /*#__PURE__*/React.createElement("div", {
     style: {
       position: "relative",
       display: "flex",
@@ -2255,7 +2378,7 @@ function CaseNumbersCard(_p = {}) {
       alignSelf: "stretch",
       whiteSpace: "pre-wrap"
     }
-  }, "Реализовали проект по оптимизации процессов разработки и внедрения новых сервисов:\r", "\n", "• ", "Ускорена реализация проектов за счет оптимизации процессов разработки \u000bи внедрения\r", "\n", "• ", "Повышена эффективность интеграционной \u000bшины данных и системы сбора и обработки платежей за коммунальные услуги\r", "\n", "• ", "Внедрена система ЭДО, расширившая возможности компании в области документооборота\r"))), /*#__PURE__*/React.createElement("div", {
+  }, "Реализовали проект по оптимизации процессов разработки и внедрения новых сервисов:\r", "\n", "• ", "Ускорена реализация проектов за счет оптимизации процессов разработки и внедрения\r", "\n", "• ", "Повышена эффективность интеграционной шины данных и системы сбора и обработки платежей за коммунальные услуги\r", "\n", "• ", "Внедрена система ЭДО, расширившая возможности компании в области документооборота\r"))), /*#__PURE__*/React.createElement("div", {
     style: {
       position: "relative",
       borderRadius: 48,
@@ -2283,7 +2406,7 @@ function CaseNumbersCard(_p = {}) {
       alignSelf: "stretch",
       whiteSpace: "pre-wrap"
     }
-  }, "• ", "Одновременная работа 15 специалистов \u000bна проектах заказчика\r", "\n", "• ", "Экономия времени на развитии сервисов \u000bза счет быстрого найма и компетенций специалистов\r")));
+  }, "• ", "Одновременная работа 15 специалистов на проектах заказчика\r", "\n", "• ", "Экономия времени на развитии сервисов за счет быстрого найма и компетенций специалистов\r")));
   const __body1 = () => /*#__PURE__*/React.createElement("div", {
     className: props.className,
     style: {
@@ -2470,7 +2593,7 @@ function CaseNumbersCard(_p = {}) {
       alignSelf: "stretch",
       whiteSpace: "pre-wrap"
     }
-  }, "• ", "Одновременная работа 15 специалистов \u000bна проектах заказчика\r", "\n", "• ", "Экономия времени на развитии сервисов \u000bза счет быстрого найма и компетенций специалистов\r")));
+  }, "• ", "Одновременная работа 15 специалистов на проектах заказчика\r", "\n", "• ", "Экономия времени на развитии сервисов за счет быстрого найма и компетенций специалистов\r")));
   const __impls = {
     // figma: Property 1=Default
     "property1=default": __body0,
@@ -2592,6 +2715,136 @@ function CaseSummary(_p = {}) {
 }
 Object.assign(__ds_scope, { CaseSummary, __ds_default_components_cards_CaseSummary_ec1fnk: CaseSummary });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/cards/CaseSummary.jsx", error: String((e && e.message) || e) }); }
+
+// components/export/ExportGuard.jsx
+try { (() => {
+// Ставится автоматически при загрузке _ds_bundle.js. Та же логика, что в assets/export-guard.js.
+if (typeof window !== 'undefined' && !window.krokExportCheck) {
+  (() => {
+    const IMG = 'img,canvas,svg,picture,video,[class*="fig-asset"]';
+    const TXT = 'span,p,h1,h2,h3,h4,h5,h6,li,ul,ol,a,button,label,td,th';
+    const hasText = el => !!el.innerText?.trim() || !!el.querySelector(TXT);
+    const bgUrl = el => /url\(/.test(getComputedStyle(el).backgroundImage);
+    const isImg = el => el.matches(IMG) || bgUrl(el);
+    const imgs = el => [...el.querySelectorAll('*')].filter(isImg).filter(n => !n.closest('svg') || n.tagName.toLowerCase() === 'svg');
+    const safeFrame = (img, root) => {
+      let n = img;
+      while (n.parentElement && n.parentElement !== root && !hasText(n.parentElement)) n = n.parentElement;
+      return n;
+    };
+    // разбить "a, b, c" по запятым верхнего уровня
+    const layers = s => {
+      const out = [];
+      let d = 0,
+        cur = '';
+      for (const ch of s) {
+        if (ch === '(') d++;
+        if (ch === ')') d--;
+        if (ch === ',' && !d) {
+          out.push(cur.trim());
+          cur = '';
+        } else cur += ch;
+      }
+      if (cur.trim()) out.push(cur.trim());
+      return out;
+    };
+    const pick = (v, i) => {
+      const l = layers(v);
+      return l[i % l.length] || '';
+    };
+    function splitBg(el) {
+      const cs = getComputedStyle(el),
+        all = layers(cs.backgroundImage);
+      const idx = all.map((l, i) => /url\(/.test(l) ? i : -1).filter(i => i >= 0);
+      const layer = document.createElement('div');
+      layer.setAttribute('data-om-raster', '');
+      layer.setAttribute('data-krok-bg-layer', '');
+      Object.assign(layer.style, {
+        position: 'absolute',
+        inset: '0',
+        pointerEvents: 'none',
+        zIndex: '0',
+        borderRadius: cs.borderRadius,
+        overflow: 'hidden',
+        backgroundImage: idx.map(i => all[i]).join(', '),
+        backgroundSize: idx.map(i => pick(cs.backgroundSize, i)).join(', '),
+        backgroundPosition: idx.map(i => pick(cs.backgroundPosition, i)).join(', '),
+        backgroundRepeat: idx.map(i => pick(cs.backgroundRepeat, i)).join(', ')
+      });
+      const rest = all.filter((_, i) => !idx.includes(i));
+      el.style.backgroundImage = rest.length ? rest.join(', ') : 'none';
+      if (cs.position === 'static') el.style.position = 'relative';
+      [...el.children].forEach(c => {
+        if (getComputedStyle(c).position === 'static') c.style.position = 'relative';
+        if (!c.style.zIndex) c.style.zIndex = '1';
+      });
+      el.prepend(layer);
+    }
+    function fix() {
+      const log = [];
+      document.querySelectorAll('[data-om-raster]').forEach(el => {
+        if (!hasText(el)) {
+          if (!isImg(el) && !imgs(el).length) {
+            el.removeAttribute('data-om-raster');
+            log.push(['без картинки — снят', el]);
+          }
+          return;
+        }
+        el.removeAttribute('data-om-raster');
+        if (bgUrl(el)) splitBg(el);
+        const targets = new Set(imgs(el).map(i => safeFrame(i, el)));
+        targets.forEach(t => t.setAttribute('data-om-raster', ''));
+        log.push(['текст в растр-кадре — растр перенесён на картинки', el]);
+      });
+      document.querySelectorAll('body *').forEach(el => {
+        if (el.hasAttribute('data-krok-bg-layer') || el.closest('svg') || !hasText(el)) return;
+        if (bgUrl(el) && !el.matches(IMG)) {
+          splitBg(el);
+          log.push(['фон-картинка под текстом — вынесена в отдельный слой', el]);
+        }
+        const cs = getComputedStyle(el);
+        if (cs.filter !== 'none' || cs.backdropFilter && cs.backdropFilter !== 'none' || cs.mixBlendMode !== 'normal' || cs.maskImage && cs.maskImage !== 'none' || cs.webkitMaskImage && cs.webkitMaskImage !== 'none') {
+          el.style.filter = 'none';
+          el.style.backdropFilter = 'none';
+          el.style.mixBlendMode = 'normal';
+          el.style.maskImage = 'none';
+          el.style.webkitMaskImage = 'none';
+          log.push(['эффект на блоке с текстом снят (иначе блок уходит в растр)', el]);
+        }
+      });
+      if (log.length) console.warn('[КРОК export-guard] исправлено:', log);
+      return log.length;
+    }
+    // проверка перед экспортом: пустой массив = можно экспортировать
+    window.krokExportCheck = () => {
+      fix();
+      return [...document.querySelectorAll('[data-om-raster]')].filter(hasText).concat([...document.querySelectorAll('body *')].filter(el => !el.hasAttribute('data-krok-bg-layer') && !el.matches(IMG) && hasText(el) && bgUrl(el)));
+    };
+    window.krokExportGuard = fix;
+    const run = () => {
+      fix();
+      new MutationObserver(m => {
+        if (m.every(r => r.target.closest?.('[data-krok-bg-layer]'))) return;
+        clearTimeout(run.t);
+        run.t = setTimeout(fix, 100);
+      }).observe(document.body, {
+        subtree: true,
+        childList: true,
+        attributes: true,
+        attributeFilter: ['data-om-raster', 'style', 'class']
+      });
+    };
+    document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', run) : run();
+    addEventListener('beforeprint', fix);
+  })();
+}
+
+/** Невидимый компонент: подключает защиту экспорта. Обычно не нужен — защита ставится при загрузке бандла. */
+function ExportGuard() {
+  return null;
+}
+Object.assign(__ds_scope, { ExportGuard });
+})(); } catch (e) { __ds_ns.__errors.push({ path: "components/export/ExportGuard.jsx", error: String((e && e.message) || e) }); }
 
 // components/logo-rows/LogoRow.jsx
 try { (() => {
@@ -3992,6 +4245,8 @@ __ds_ns.ResultsCard = __ds_scope.ResultsCard;
 __ds_ns.ResultsPair = __ds_scope.ResultsPair;
 
 __ds_ns.Tag = __ds_scope.Tag;
+
+__ds_ns.ExportGuard = __ds_scope.ExportGuard;
 
 __ds_ns.LogoRow = __ds_scope.LogoRow;
 

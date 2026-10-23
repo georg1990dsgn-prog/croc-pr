@@ -1,0 +1,43 @@
+:root{
+/* КРОК/Основные — 8 primary colour styles (exact HEX from source) */
+--krok-iconic-green:#00C573;
+--krok-lime-green:#73E553;
+--krok-light-green:#C3F5B7;
+--krok-dark-green:#023932;
+--krok-black:#000706;
+--krok-white:#EBEFF3;
+--krok-lime-accent:#E7FC71;
+--krok-pure-white:#FFFFFF;
+
+/* Supporting values used in the file (not published as styles) */
+--krok-ink:#082C31;          /* main text on light */
+--krok-ink-muted:#526C66;    /* captions, style names, meta */
+--krok-line:#CFDCD8;         /* 1px dividers, light swatch outline */
+--krok-deep:#041913;         /* gradient / overlay base */
+--krok-petrol:#002B31;       /* gradient stop */
+--krok-forest:#08483C;       /* gradient stop */
+
+/* КРОК/Градиенты — 5 fill styles */
+--krok-gradient-brand:linear-gradient(58.977deg,#002B31 16.16%,#00C573 34.62%,#08483C 76.94%); /* @kind color */            /* Фирменный фон */
+--krok-gradient-green-vertical:linear-gradient(10.926deg,#041913 28.09%,#023932 40.65%,#00C573 94.75%); /* @kind color */   /* Зелёный вертикальный */
+--krok-overlay-dark:linear-gradient(51.171deg,rgba(4,25,19,0.16) 24.76%,#041913 77.57%); /* @kind color */                  /* Тёмный оверлей · α 0,16 → 1 */
+/* Approximated from render — exact stops not readable in source (α 0 → 1) */
+--krok-overlay-extra-01:linear-gradient(51.171deg,#000706 0%,rgba(0,7,6,0) 100%); /* @kind color */                          /* Дополнительный 01 */
+--krok-overlay-extra-02:linear-gradient(51.171deg,#023932 24.76%,rgba(2,57,50,0) 100%); /* @kind color */                    /* Дополнительный 02 */
+
+/* Semantic aliases */
+--surface-page:var(--krok-pure-white);
+--surface-soft:var(--krok-white);
+--surface-tint:var(--krok-light-green);
+--surface-inverse:var(--krok-dark-green);
+--surface-deep:var(--krok-deep);
+--text-primary:var(--krok-ink);
+--text-heading:var(--krok-dark-green);
+--text-muted:var(--krok-ink-muted);
+--text-accent:var(--krok-iconic-green);
+--text-on-dark:var(--krok-pure-white);
+--accent:var(--krok-iconic-green);
+--accent-highlight:var(--krok-lime-accent);
+--border-subtle:var(--krok-line);
+--border-strong:var(--krok-ink);
+}

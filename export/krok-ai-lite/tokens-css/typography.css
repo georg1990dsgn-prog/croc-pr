@@ -1,0 +1,25 @@
+:root{
+--font-wide:"CoFo Weather 20240219 Wide Medium","Helvetica Neue",Arial,sans-serif;   /* Wide Medium · 500 */
+--font-normal:"CoFo Weather 20240219 Normal","Helvetica Neue",Arial,sans-serif; /* Normal Regular · 400 */
+--weight-wide:500;
+--weight-normal:400;
+--leading:1.2;      /* all styles: 120% */
+--tracking:0;       /* all styles: 0% */
+
+/* Типографика/CoFo Weather — 10 text styles */
+--type-accent-104:104px;  /* Акцентные цифры · Wide Medium */
+--type-accent-80:80px;
+--type-heading-72:72px;   /* Заголовки и подзаголовки · Wide Medium */
+--type-heading-56:56px;
+--type-heading-48:48px;
+--type-heading-32:32px;
+--type-heading-24:24px;
+--type-body-40:40px;      /* Основной текст · Normal Regular */
+--type-body-24:24px;
+--type-body-18:18px;
+}
+.krok-accent-104,.krok-accent-80,.krok-heading-72,.krok-heading-56,.krok-heading-48,.krok-heading-32,.krok-heading-24{font-family:var(--font-wide);font-weight:500;line-height:1.2;letter-spacing:0}
+.krok-body-40,.krok-body-24,.krok-body-18{font-family:var(--font-normal);font-weight:400;line-height:1.2;letter-spacing:0}
+.krok-accent-104{font-size:104px}.krok-accent-80{font-size:80px}
+.krok-heading-72{font-size:72px}.krok-heading-56{font-size:56px}.krok-heading-48{font-size:48px}.krok-heading-32{font-size:32px}.krok-heading-24{font-size:24px}
+.krok-body-40{font-size:40px}.krok-body-24{font-size:24px}.krok-body-18{font-size:18px}

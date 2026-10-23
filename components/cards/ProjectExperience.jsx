@@ -16,15 +16,7 @@ export function ProjectExperience(_p = {}) {
       position: "relative",
       ...props.style,
     }}>
-      <div data-om-raster="" style={{
-        position: "absolute",
-        inset: 0,
-        overflow: "hidden",
-        borderRadius: "inherit",
-      }}>
-        <div style={{position:"absolute",left:-363,top:-361,width:1728,height:1175,background:"var(--krok-gradient-brand)"}} />
-        <div style={{position:"absolute",left:0,top:0,transform:"matrix(-1,0,0,1,1106.667,-70)",transformOrigin:"0 0",width:1210.667,height:680.369,background:"var(--krok-overlay-dark)"}} />
-      </div>
+      <div style={{position:"absolute",inset:0,borderRadius:"inherit",background:"var(--krok-gradient-project)"}} />
       <span style={{
         position: "relative",
         fontFamily: "var(--font-wide)",

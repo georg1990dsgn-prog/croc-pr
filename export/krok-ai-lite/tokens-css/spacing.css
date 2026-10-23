@@ -1,0 +1,16 @@
+:root{
+/* 8-px grid — all spacing is a multiple of 8 */
+--space-unit:8px;
+--space-1:8px;
+--space-2:16px;
+--space-3:24px;
+--space-4:32px;
+--space-5:40px;
+--space-6:48px;
+--space-8:64px;
+--space-10:80px;
+/* Corner radii — 8-px grid */
+--radius-s:24px;
+--radius-m:32px;
+--radius-l:48px;
+}

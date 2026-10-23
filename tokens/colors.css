@@ -20,6 +20,7 @@
 /* КРОК/Градиенты — 5 fill styles */
 --krok-gradient-brand:linear-gradient(58.977deg,#002B31 16.16%,#00C573 34.62%,#08483C 76.94%); /* @kind color */            /* Фирменный фон */
 --krok-gradient-green-vertical:linear-gradient(10.926deg,#041913 28.09%,#023932 40.65%,#00C573 94.75%); /* @kind color */   /* Зелёный вертикальный */
+--krok-gradient-project:linear-gradient(10.926deg,#041913 40%,#032a24 62%,#0a6b4a 100%); /* @kind color */ /* Плашка «Проектный опыт» одним слоем (для PPTX) */
 --krok-overlay-dark:linear-gradient(51.171deg,rgba(4,25,19,0.16) 24.76%,#041913 77.57%); /* @kind color */                  /* Тёмный оверлей · α 0,16 → 1 */
 /* Approximated from render — exact stops not readable in source (α 0 → 1) */
 --krok-overlay-extra-01:linear-gradient(51.171deg,#000706 0%,rgba(0,7,6,0) 100%); /* @kind color */                          /* Дополнительный 01 */

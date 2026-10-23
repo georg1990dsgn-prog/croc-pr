@@ -1,0 +1,7 @@
+<!-- @dsCard group="Компоненты" viewport="700x220" name="Защита экспорта" subtitle="Текст никогда не попадает в картинку при выгрузке в PPTX" -->
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../styles.css"><script src="../../_ds_bundle.js"></script>
+<style>body{margin:0;padding:24px;background:#fff;font-family:var(--font-normal);color:var(--krok-dark-green);display:flex;flex-direction:column;gap:16px}.r{display:flex;gap:16px;align-items:center;font-size:18px}.k{font-family:var(--font-wide);font-weight:500;font-size:24px}code{font-size:16px}</style></head>
+<body><span class="k">Растр-кадр с текстом исправляется автоматически</span>
+<div id="demo" data-om-raster="" style="position:relative;width:320px;height:80px;border-radius:24px;overflow:hidden;background:var(--krok-dark-green)"><img src="../../assets/photos/office-it.webp" alt="" style="width:100%;height:100%;object-fit:cover;opacity:.6"><span style="position:absolute;left:16px;top:24px;color:#EBEFF3;font-size:24px">Заголовок</span></div>
+<div class="r" id="res"></div>
+<script>setTimeout(()=>{const d=document.getElementById('demo');document.getElementById('res').innerHTML='Кадр с текстом: <code>data-om-raster '+(d.hasAttribute('data-om-raster')?'остался':'снят')+'</code> · картинка: <code>'+(d.querySelector('[data-om-raster]')?'выгружается PNG':'—')+'</code>'},300)</script></body></html>

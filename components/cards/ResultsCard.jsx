@@ -197,7 +197,7 @@ export function ResultsCard(_p = {}) {
             lineHeight: 1.2000000476837158,
             color: "rgb(8,44,49)",
             flexShrink: 0,
-          }}>{props.text3 ?? "Создали единую среду для экспортера, поставщиков, \u000bпорта и элеватора\r"}</span>
+          }}>{props.text3 ?? "Создали единую среду для экспортера, поставщиков, порта и элеватора\r"}</span>
         </div>
         <div style={{
           position: "relative",

@@ -3250,11 +3250,11 @@ function Screen5(_p = {}) {
       boxSizing: "border-box"
     }
   }, /*#__PURE__*/React.createElement("div", {
-    "data-om-raster": "",
     style: {
       position: "absolute",
       inset: 0,
-      background: "var(--krok-overlay-dark), var(--krok-gradient-green-vertical)"
+      borderRadius: "inherit",
+      background: "var(--krok-gradient-project)"
     }
   }), /*#__PURE__*/React.createElement("span", {
     style: {

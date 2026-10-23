@@ -1,0 +1,363 @@
+{
+ "size": {
+  "px": [
+   1920,
+   1080
+  ],
+  "pt": [
+   960,
+   540
+  ],
+  "inch": [
+   13.333,
+   7.5
+  ],
+  "note": "Каждый слой — PNG 1920×1080, вставлять в 0,0 на весь слайд, без масштаба и обрезки."
+ },
+ "order": [
+  "base",
+  "image",
+  "over",
+  "content"
+ ],
+ "photos": [
+  "assets/photos/agro.jpg",
+  "assets/photos/contact-center.jpg",
+  "assets/photos/data-center.jpg",
+  "assets/photos/energy-pipes.jpg",
+  "assets/photos/logistics.jpg",
+  "assets/photos/medicine.jpg",
+  "assets/photos/office-it.jpg",
+  "assets/photos/oil-gas.jpg",
+  "assets/photos/retail-horeca.jpg"
+ ],
+ "slides": {
+  "title-1": {
+   "base": "brand-rail720_base.jpg",
+   "image": {
+    "type": "wave",
+    "default": "column_wave-1.png",
+    "options": [
+     "column_wave-1.png",
+     "column_wave-2.png",
+     "column_wave-3.png"
+    ]
+   }
+  },
+  "title-2": {
+   "base": "brand-rail360_base.jpg",
+   "image": {
+    "type": "wave",
+    "default": "column_wave-2.png",
+    "options": [
+     "column_wave-1.png",
+     "column_wave-2.png",
+     "column_wave-3.png"
+    ]
+   }
+  },
+  "title-3": {
+   "base": "brand-rail360_base.jpg",
+   "image": {
+    "type": "wave",
+    "default": "right_wave-A.png",
+    "options": [
+     "right_wave-A.png",
+     "column_wave-1.png",
+     "column_wave-2.png",
+     "column_wave-3.png"
+    ]
+   }
+  },
+  "title-4": {
+   "base": {
+    "color": "#00C573"
+   },
+   "image": {
+    "type": "photo",
+    "window_px": [
+     0,
+     0,
+     1920,
+     1080
+    ],
+    "window_pt": [
+     0,
+     0,
+     960,
+     540
+    ],
+    "fit": "crop-to-fill",
+    "default": "assets/photos-slide/title-4-fullbleed.jpg"
+   },
+   "over": "photo-full_over-rail360.png"
+  },
+  "title-5": {
+   "base": {
+    "color": "#00C573"
+   },
+   "image": {
+    "type": "photo",
+    "window_px": [
+     0,
+     0,
+     1920,
+     1080
+    ],
+    "window_pt": [
+     0,
+     0,
+     960,
+     540
+    ],
+    "fit": "crop-to-fill",
+    "default": "assets/photos-slide/title-5-fullbleed.jpg"
+   },
+   "over": "photo-full_over-rail720.png"
+  },
+  "title-6": {
+   "base": {
+    "color": "#00C573"
+   },
+   "image": {
+    "type": "photo",
+    "window_px": [
+     0,
+     0,
+     1920,
+     1080
+    ],
+    "window_pt": [
+     0,
+     0,
+     960,
+     540
+    ],
+    "visible_px": [
+     0,
+     0,
+     1920,
+     720
+    ],
+    "fit": "crop-to-fill",
+    "default": "assets/photos-slide/title-6-fullbleed.jpg"
+   },
+   "over": "photo-top_over-band720.png"
+  },
+  "title-7": {
+   "base": "brand_base.jpg",
+   "image": {
+    "type": "wave",
+    "default": "top_wave-title7.png",
+    "options": [
+     "top_wave-title7.png",
+     "top_wave-1.png",
+     "top_wave-2.png",
+     "top_wave-3.png"
+    ]
+   },
+   "over": "band720_over.png"
+  },
+  "closing-1": {
+   "base": "brand_base.jpg",
+   "image": {
+    "type": "wave",
+    "default": "top_wave-closing.png",
+    "options": [
+     "top_wave-closing.png",
+     "top_wave-1.png",
+     "top_wave-2.png",
+     "top_wave-3.png"
+    ]
+   },
+   "over": "band720_over.png"
+  },
+  "contents-3": {
+   "base": "panel-left_base.jpg",
+   "image": {
+    "type": "wave",
+    "default": "panel-left_wave-2.png",
+    "options": [
+     "panel-left_wave-1.png",
+     "panel-left_wave-2.png",
+     "panel-left_wave-3.png"
+    ]
+   },
+   "over": "panel-left_over-shade.png"
+  },
+  "bento-2": {
+   "base": "panel-left_base.jpg",
+   "image": {
+    "type": "wave",
+    "default": "panel-left_wave-2.png",
+    "options": [
+     "panel-left_wave-1.png",
+     "panel-left_wave-2.png",
+     "panel-left_wave-3.png"
+    ]
+   },
+   "over": "panel-left_over-shade.png"
+  },
+  "case-1": {
+   "base": {
+    "color": "#FFFFFF"
+   },
+   "image": {
+    "type": "photo",
+    "window_px": [
+     1280,
+     0,
+     640,
+     1080
+    ],
+    "window_pt": [
+     640,
+     0,
+     320,
+     540
+    ],
+    "fit": "crop-to-fill",
+    "radius": 0,
+    "default": "assets/photos-slide/case-side-photo.jpg"
+   },
+   "over": "photo-right_over-stars.png"
+  },
+  "logo-1": {
+   "base": "panel-right730_base.jpg",
+   "image": {
+    "type": "wave",
+    "default": "panel-right730_wave-2.png",
+    "options": [
+     "panel-right730_wave-1.png",
+     "panel-right730_wave-2.png",
+     "panel-right730_wave-3.png",
+     null
+    ]
+   }
+  },
+  "bento-3": {
+   "base": "strip-top_base.jpg",
+   "image": {
+    "type": "wave",
+    "default": "strip-top_wave-2.png",
+    "options": [
+     "strip-top_wave-1.png",
+     "strip-top_wave-2.png",
+     "strip-top_wave-3.png"
+    ]
+   }
+  },
+  "bento-4": {
+   "base": "strip-bottom_base.jpg",
+   "image": {
+    "type": "wave",
+    "default": "strip-bottom_wave-2.png",
+    "options": [
+     "strip-bottom_wave-1.png",
+     "strip-bottom_wave-2.png",
+     "strip-bottom_wave-3.png"
+    ]
+   }
+  },
+  "bento-7": {
+   "base": "panel-right640_base.jpg",
+   "image": {
+    "type": "wave",
+    "default": "panel-right640_wave-1.png",
+    "options": [
+     "panel-right640_wave-1.png",
+     "panel-right640_wave-2.png",
+     "panel-right640_wave-3.png"
+    ]
+   }
+  },
+  "contents-1": {
+   "base": {
+    "color": "#023932"
+   }
+  },
+  "data-4": {
+   "base": {
+    "color": "#023932"
+   }
+  },
+  "case-2": {
+   "base": {
+    "color": "#FFFFFF"
+   },
+   "image": {
+    "type": "photo",
+    "window_px": [
+     1280,
+     0,
+     640,
+     1080
+    ],
+    "window_pt": [
+     640,
+     0,
+     320,
+     540
+    ],
+    "fit": "crop-to-fill",
+    "radius": 0,
+    "default": "assets/photos-slide/case-side-photo.jpg"
+   },
+   "over": "photo-right_over-stars.png"
+  },
+  "case-6": {
+   "base": {
+    "color": "#FFFFFF"
+   },
+   "image": {
+    "type": "photo",
+    "window_px": [
+     1280,
+     0,
+     640,
+     1080
+    ],
+    "window_pt": [
+     640,
+     0,
+     320,
+     540
+    ],
+    "fit": "crop-to-fill",
+    "radius": 0,
+    "default": "assets/photos-slide/case-side-photo.jpg"
+   },
+   "over": "photo-right_over-stars.png"
+  },
+  "data-1": {
+   "base": "strip-top_base.jpg",
+   "image": {
+    "type": "wave",
+    "default": "strip-top_wave-2.png",
+    "options": [
+     "strip-top_wave-1.png",
+     "strip-top_wave-2.png",
+     "strip-top_wave-3.png"
+    ]
+   }
+  },
+  "speakers-2": {
+   "base": "strip-top_base.jpg",
+   "image": {
+    "type": "wave",
+    "default": "strip-top_wave-2.png",
+    "options": [
+     "strip-top_wave-1.png",
+     "strip-top_wave-2.png",
+     "strip-top_wave-3.png"
+    ]
+   }
+  }
+ },
+ "slides_light_default": {
+  "base": {
+   "color": "#EBEFF3"
+  },
+  "note": "Все остальные примеры — сплошной #EBEFF3 без слоёв."
+ }
+}

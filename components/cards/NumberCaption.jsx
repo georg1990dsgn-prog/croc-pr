@@ -66,7 +66,7 @@ export function NumberCaption(_p = {}) {
         color: "rgb(8,44,49)",
         flexShrink: 0,
         alignSelf: "stretch",
-      }}>{props.text1 ?? "Плановое количество пользователей SRM, \u000bв т. ч. внешние контрагенты\r"}</span>
+      }}>{props.text1 ?? "Плановое количество пользователей SRM, в т. ч. внешние контрагенты\r"}</span>
     </div>
   );
   const __impls = {

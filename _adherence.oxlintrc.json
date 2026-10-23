@@ -16,8 +16,10 @@
         "patterns": [
           {
             "group": [
+              "assets/**",
               "components/backgrounds/**",
               "components/cards/**",
+              "components/export/**",
               "components/logo-rows/**",
               "components/speakers/**",
               "components/tables/**"
@@ -146,12 +148,24 @@
         "message": "<SculptureWave> variant must be one of 'Default' | 'Variant2' | 'Variant3'."
       },
       {
-        "selector": "JSXOpeningElement[name.name='SlideBackground'] > JSXAttribute > JSXIdentifier[name!=/^(?:variant|sculpture|wave|children|className|style|key|ref|className|style|children)$/]",
-        "message": "<SlideBackground> doesn't accept that prop. Declared props: variant, sculpture, wave, children, className, style."
+        "selector": "JSXOpeningElement[name.name='SlideBackground'] > JSXAttribute > JSXIdentifier[name!=/^(?:variant|sculpture|wave|panelWave|strip|photo|layer|children|className|style|key|ref|className|style|children)$/]",
+        "message": "<SlideBackground> doesn't accept that prop. Declared props: variant, sculpture, wave, panelWave, strip, photo, layer, children, className, style."
       },
       {
         "selector": "JSXOpeningElement[name.name='SlideBackground'] > JSXAttribute[name.name='wave'] > Literal[value!=/^(?:Default|Variant2|Variant3|right)$/]",
         "message": "<SlideBackground> wave must be one of 'Default' | 'Variant2' | 'Variant3' | 'right'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='SlideBackground'] > JSXAttribute[name.name='panelWave'] > Literal[value!=/^(?:Default|Variant2|Variant3)$/]",
+        "message": "<SlideBackground> panelWave must be one of 'Default' | 'Variant2' | 'Variant3'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='SlideBackground'] > JSXAttribute[name.name='strip'] > Literal[value!=/^(?:Variant4|Variant7|Variant8)$/]",
+        "message": "<SlideBackground> strip must be one of 'Variant4' | 'Variant7' | 'Variant8'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='SlideBackground'] > JSXAttribute[name.name='layer'] > Literal[value!=/^(?:all|base|image|over)$/]",
+        "message": "<SlideBackground> layer must be one of 'all' | 'base' | 'image' | 'over'."
       },
       {
         "selector": "JSXOpeningElement[name.name='SpeakerCard'] > JSXAttribute > JSXIdentifier[name!=/^(?:className|style|property1|text1|text2|photo|speaker|key|ref|className|style|children)$/]",
@@ -229,6 +243,9 @@
       "DataTable": {
         "replaces": []
       },
+      "ExportGuard": {
+        "replaces": []
+      },
       "LogoRow": {
         "replaces": []
       },
@@ -288,6 +305,7 @@
       "--krok-forest",
       "--krok-gradient-brand",
       "--krok-gradient-green-vertical",
+      "--krok-gradient-project",
       "--krok-iconic-green",
       "--krok-ink",
       "--krok-ink-muted",
@@ -355,6 +373,7 @@
       "--krok-forest": "color",
       "--krok-gradient-brand": "color",
       "--krok-gradient-green-vertical": "color",
+      "--krok-gradient-project": "color",
       "--krok-overlay-dark": "color",
       "--krok-overlay-extra-01": "color",
       "--krok-overlay-extra-02": "color",
