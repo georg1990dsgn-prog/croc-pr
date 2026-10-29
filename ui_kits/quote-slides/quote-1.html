@@ -1,0 +1,22 @@
+<!-- @dsCard group="Примеры слайдов" viewport="1920x1080" name="Цитата 1" subtitle="Цитата.fig · фрейм 41 · фон Variant11 + спикер" -->
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><title>Цитата 1</title>
+<link rel="stylesheet" href="../../styles.css">
+<style>body{margin:0;background:#fff;font-family:var(--font-normal)}a{color:var(--krok-dark-green)}a:hover{color:var(--krok-iconic-green)}
+.slide{width:1920px;height:1080px;overflow:hidden;position:relative}
+.spk span{color:#082C31!important}</style>
+<script src="../../assets/export-guard.js"></script>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script>
+</head><body><div id="root" class="slide" data-screen-label="Цитата 1"></div>
+<script>
+const {SlideBackground,SpeakerCard}=window.DesignSystem_d74569;const h=React.createElement;
+const T={position:'absolute',left:80,top:80,width:1069,display:'flex',flexDirection:'column',gap:32,alignItems:'flex-start'};
+ReactDOM.createRoot(document.getElementById('root')).render([
+h(SlideBackground,{key:'bg',variant:'Variant11',style:{position:'absolute',inset:0}}),
+h('div',{key:'t',style:T},
+ h('span',{style:{fontFamily:'var(--font-wide)',fontWeight:500,fontSize:72,lineHeight:1.2,color:'#082C31'}},'Цитата'),
+ h('span',{style:{fontFamily:'var(--font-normal)',fontWeight:400,fontSize:40,lineHeight:1.2,color:'#082C31'}},'Проектируем и внедряем комплексные системы автоматизации, которые позволяют отслеживать состояние серверов, сетей и критичных бизнес-приложений в режиме реального времени. Наша экспертиза помогает предотвращать до 90% инцидентов еще до того, как они повлияют на пользователей.')),
+h('div',{key:'s',className:'spk',style:{position:'absolute',left:80,top:880}},h(SpeakerCard,{property1:'frame 4',speaker:'спикер_1',text1:'Имя Фамилия',text2:'Должность в 2 строки'}))
+]);
+</script></body></html>

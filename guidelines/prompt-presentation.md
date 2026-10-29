@@ -35,6 +35,23 @@
 - Без капса и text-transform. Лайм #E7FC71 — только теги и крупные цифры, текст лаймом не красить. Цветных буллитов нет.
 - Нет ручных переносов; текст не выходит за контейнер. Не помещается → пример с большей областью, потом кегль на шаг меньше. Текст не сокращать.
 
+4а. Композиция (readme → 7б) — проверь скриптом каждый слайд
+- Все блоки заканчиваются на одной линии y = 1000; ничего не выходит за 1920×1080.
+- Карточки в ряду — одной высоты; колонки нижнего ряда совпадают с верхним.
+- Ни одного наложения блоков; равноправные блоки оформлены одинаково; нет пустых карточек; нет серых карточек на белом.
+Скрипт (запусти в каждом слайде, результат должен быть пустым):
+```js
+(()=>{const S=document.querySelector('[data-screen-label]')||document.body,r0=S.getBoundingClientRect(),k=1920/r0.width,out=[];
+const R=e=>{const r=e.getBoundingClientRect();return{x:(r.left-r0.left)*k,y:(r.top-r0.top)*k,r:(r.right-r0.left)*k,b:(r.bottom-r0.top)*k,e}};
+const isImg=e=>e.closest('[data-om-raster]');
+const blocks=[...S.querySelectorAll('div,span,ul,ol')].filter(e=>!isImg(e)&&(getComputedStyle(e).backgroundColor!=='rgba(0, 0, 0, 0)'||/^(SPAN|UL|OL)$/.test(e.tagName))).map(R).filter(b=>b.r-b.x>20&&b.b-b.y>20);
+blocks.forEach(b=>{if(b.x<-1||b.y<-1||b.r>1921||b.b>1081)out.push('за краем: '+(b.e.textContent||'').slice(0,40))});
+const top=blocks.filter(b=>!blocks.some(o=>o!==b&&o.e.contains(b.e)&&o.e!==S));
+for(let i=0;i<top.length;i++)for(let j=i+1;j<top.length;j++){const a=top[i],c=top[j];if(a.x<c.r-2&&c.x<a.r-2&&a.y<c.b-2&&c.y<a.b-2)out.push('наложение: «'+(a.e.textContent||'').slice(0,30)+'» × «'+(c.e.textContent||'').slice(0,30)+'»')}
+const cards=top.filter(b=>getComputedStyle(b.e).backgroundColor!=='rgba(0, 0, 0, 0)'&&b.y>300);const bt=[...new Set(cards.map(b=>Math.round(b.b)))];if(bt.length>1)out.push('разная нижняя линия карточек: '+bt.join(', '));
+return out})()
+```
+
 5. Картинки и экспорт
 - Текст никогда не внутри кадра с data-om-raster: в растр-кадре только фото, волна, фон, звёзды. Заголовки, подписи, теги, цифры — отдельным слоем поверх, иначе при экспорте текст задвоится.
 - Волна — отдельная PNG-картинка в кадре с data-om-raster, всегда обрезана краем слайда: ничего не выходит за 1920×1080.

@@ -1,11 +1,14 @@
 import * as React from 'react';
+/** Карточка кейса 1120×630: заголовок Iconic Green + описание слева, 3 тёмные плашки результатов справа (up.fig, «Frame 2087327166»). */
 export interface CaseCardProps {
   className?: string;
   style?: React.CSSProperties;
-  /** Text content; defaults to "Аутсорсинг ИТ-специалистов в энергосбытовой компании". */
+  /** Заголовок кейса (Wide Medium 24, Iconic Green). */
   text1?: string;
-  /** Text content; defaults to "После ухода зарубежного вендора была реализована замена Wi-Fi инфраструктуры \u000bна складских комплексах по всей России \u000bбез остановки операционных процессов.\r\nЗа 3 недели выполнено радиообследование, радиопланирование и проектирование сети \u000bс учетом сложной складской среды: высокие стеллажи, длинные пролеты и нестабильные условия распространения сигнала.\r". */
+  /** Описание (Normal Regular 24). Абзацы разделять \n, без ручных переносов строк. */
   text2?: string;
+  /** Тексты плашек результатов (Dark green, 426×164). По умолчанию 3. */
+  results?: string[];
 }
 export declare const CaseCard: React.FC<CaseCardProps>;
 export default CaseCard;

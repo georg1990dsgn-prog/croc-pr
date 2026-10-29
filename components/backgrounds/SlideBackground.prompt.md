@@ -12,7 +12,7 @@ Variants (Figma names, Property 1):
 - Variant5 / Variant6 — фото/градиент сверху, светлая полоса #EBEFF3 снизу 360px.
 - Variant7 — сплошной Dark green #023932. Variant8 — сплошной #EBEFF3.
 - Variant9 / Variant12 — градиентная панель слева 1280px со скруглением 48px справа сверху (9 — с затемнением).
-- Variant11 — градиентная панель справа 730px.
+- Variant11 — градиентная панель справа 730px с волной (sculpture={false} — без волны).
 - Variant10 — белый, фото справа 640px, две звезды Dark green на x=1232.
 - Variant13 / Variant14 — полоса-волна 359px сверху / снизу, остальное светлое.
 

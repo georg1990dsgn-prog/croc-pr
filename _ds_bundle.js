@@ -1,4 +1,4 @@
-/* @ds-bundle: {"format":4,"namespace":"DesignSystem_d74569","components":[{"name":"SculptureColumn","sourcePath":"components/backgrounds/SculptureColumn.jsx"},{"name":"SculpturePanel","sourcePath":"components/backgrounds/SculpturePanel.jsx"},{"name":"SculptureWave","sourcePath":"components/backgrounds/SculptureWave.jsx"},{"name":"SlideBackground","sourcePath":"components/backgrounds/SlideBackground.jsx"},{"name":"WaveStrip","sourcePath":"components/backgrounds/WaveStrip.jsx"},{"name":"BigNumber","sourcePath":"components/cards/BigNumber.jsx"},{"name":"CaseCard","sourcePath":"components/cards/CaseCard.jsx"},{"name":"CaseNumbersCard","sourcePath":"components/cards/CaseNumbersCard.jsx"},{"name":"CaseSummary","sourcePath":"components/cards/CaseSummary.jsx"},{"name":"ClientLogo","sourcePath":"components/cards/ClientLogo.jsx"},{"name":"NumberCaption","sourcePath":"components/cards/NumberCaption.jsx"},{"name":"ProjectExperience","sourcePath":"components/cards/ProjectExperience.jsx"},{"name":"ResultItem","sourcePath":"components/cards/ResultItem.jsx"},{"name":"ResultsCard","sourcePath":"components/cards/ResultsCard.jsx"},{"name":"ResultsPair","sourcePath":"components/cards/ResultsPair.jsx"},{"name":"Tag","sourcePath":"components/cards/Tag.jsx"},{"name":"ExportGuard","sourcePath":"components/export/ExportGuard.jsx"},{"name":"LogoRow","sourcePath":"components/logo-rows/LogoRow.jsx"},{"name":"SpeakerCard","sourcePath":"components/speakers/SpeakerCard.jsx"},{"name":"SpeakerPhoto","sourcePath":"components/speakers/SpeakerPhoto.jsx"},{"name":"SpeakerPortrait","sourcePath":"components/speakers/SpeakerPortrait.jsx"},{"name":"DataTable","sourcePath":"components/tables/DataTable.jsx"}],"sourceHashes":{"assets/export-guard.js":"5c6713d5254d","components/backgrounds/SculptureColumn.jsx":"273bbfdc7339","components/backgrounds/SculpturePanel.jsx":"6d22bba8449c","components/backgrounds/SculptureWave.jsx":"ab1f0e8c20e0","components/backgrounds/SlideBackground.jsx":"f7986014443a","components/backgrounds/WaveStrip.jsx":"a5fc8ed102a7","components/cards/BigNumber.jsx":"ada2db0644d0","components/cards/CaseCard.jsx":"04b203966c16","components/cards/CaseNumbersCard.jsx":"7f615c037875","components/cards/CaseSummary.jsx":"50b6d5818731","components/cards/ClientLogo.jsx":"c45988d2241b","components/cards/NumberCaption.jsx":"d09ef6bce318","components/cards/ProjectExperience.jsx":"60fe78215c19","components/cards/ResultItem.jsx":"66fed8956934","components/cards/ResultsCard.jsx":"349925c5aaaa","components/cards/ResultsPair.jsx":"0b8604d293dd","components/cards/Tag.jsx":"ece0e0727876","components/export/ExportGuard.jsx":"eee297b45554","components/logo-rows/LogoRow.jsx":"a3b017477fb0","components/speakers/SpeakerCard.jsx":"000792ea594f","components/speakers/SpeakerPhoto.jsx":"53a2ed6506ed","components/speakers/SpeakerPortrait.jsx":"17e6c1dc3bac","components/tables/DataTable.jsx":"a3139ade6c76"},"inlinedExternals":[],"unexposedExports":[]} */
+/* @ds-bundle: {"format":4,"namespace":"DesignSystem_d74569","components":[{"name":"SculptureColumn","sourcePath":"components/backgrounds/SculptureColumn.jsx"},{"name":"SculpturePanel","sourcePath":"components/backgrounds/SculpturePanel.jsx"},{"name":"SculptureWave","sourcePath":"components/backgrounds/SculptureWave.jsx"},{"name":"SlideBackground","sourcePath":"components/backgrounds/SlideBackground.jsx"},{"name":"WaveStrip","sourcePath":"components/backgrounds/WaveStrip.jsx"},{"name":"BigNumber","sourcePath":"components/cards/BigNumber.jsx"},{"name":"CaseCard","sourcePath":"components/cards/CaseCard.jsx"},{"name":"CaseNumbersCard","sourcePath":"components/cards/CaseNumbersCard.jsx"},{"name":"CaseSummary","sourcePath":"components/cards/CaseSummary.jsx"},{"name":"ClientLogo","sourcePath":"components/cards/ClientLogo.jsx"},{"name":"NumberCaption","sourcePath":"components/cards/NumberCaption.jsx"},{"name":"ProjectExperience","sourcePath":"components/cards/ProjectExperience.jsx"},{"name":"ResultItem","sourcePath":"components/cards/ResultItem.jsx"},{"name":"ResultsCard","sourcePath":"components/cards/ResultsCard.jsx"},{"name":"ResultsPair","sourcePath":"components/cards/ResultsPair.jsx"},{"name":"Tag","sourcePath":"components/cards/Tag.jsx"},{"name":"ExportGuard","sourcePath":"components/export/ExportGuard.jsx"},{"name":"LogoRow","sourcePath":"components/logo-rows/LogoRow.jsx"},{"name":"SpeakerCard","sourcePath":"components/speakers/SpeakerCard.jsx"},{"name":"SpeakerPhoto","sourcePath":"components/speakers/SpeakerPhoto.jsx"},{"name":"SpeakerPortrait","sourcePath":"components/speakers/SpeakerPortrait.jsx"},{"name":"DataTable","sourcePath":"components/tables/DataTable.jsx"}],"sourceHashes":{"assets/export-guard.js":"0dba90171949","components/backgrounds/SculptureColumn.jsx":"3da241dfdd35","components/backgrounds/SculpturePanel.jsx":"12b1f1496c4c","components/backgrounds/SculptureWave.jsx":"fb02d5da3a47","components/backgrounds/SlideBackground.jsx":"9807f7eccd97","components/backgrounds/WaveStrip.jsx":"e882076e0551","components/cards/BigNumber.jsx":"ada2db0644d0","components/cards/CaseCard.jsx":"9ae346695a24","components/cards/CaseNumbersCard.jsx":"7f615c037875","components/cards/CaseSummary.jsx":"50b6d5818731","components/cards/ClientLogo.jsx":"c45988d2241b","components/cards/NumberCaption.jsx":"d09ef6bce318","components/cards/ProjectExperience.jsx":"60fe78215c19","components/cards/ResultItem.jsx":"1966a036467b","components/cards/ResultsCard.jsx":"349925c5aaaa","components/cards/ResultsPair.jsx":"0b8604d293dd","components/cards/Tag.jsx":"ece0e0727876","components/export/ExportGuard.jsx":"a45dd9f875cb","components/logo-rows/LogoRow.jsx":"a3b017477fb0","components/speakers/SpeakerCard.jsx":"000792ea594f","components/speakers/SpeakerPhoto.jsx":"53a2ed6506ed","components/speakers/SpeakerPortrait.jsx":"17e6c1dc3bac","components/tables/DataTable.jsx":"a3139ade6c76"},"inlinedExternals":[],"unexposedExports":[]} */
 
 (() => {
 
@@ -12,8 +12,8 @@ const __ds_scope = {};
 try { (() => {
 /* КРОК export guard: картинкой выгружаются только изображения. Подключать в <head> каждой презентации.
    1) растр-кадр (data-om-raster) с текстом → растр переносится на сами картинки;
-   2) блок с CSS-фоном-картинкой (url) и текстом внутри → картинка выносится в отдельный слой без текста
-      (иначе экспорт снимает блок целиком вместе с текстом, и текст двоится);
+   2) блок с CSS-фоном-картинкой (url) и текстом → картинка выносится в отдельный слой без текста.
+      Градиенты НЕ трогаются и никогда не растрируются: они выгружаются редактируемой заливкой;
    3) эффекты, из-за которых блок с текстом уходит в растр (filter, mask, blend, backdrop), снимаются с блоков с текстом. */
 (() => {
   if (window.krokExportCheck) return;
@@ -21,6 +21,7 @@ try { (() => {
   const TXT = 'span,p,h1,h2,h3,h4,h5,h6,li,ul,ol,a,button,label,td,th';
   const hasText = el => !!el.innerText?.trim() || !!el.querySelector(TXT);
   const bgUrl = el => /url\(/.test(getComputedStyle(el).backgroundImage);
+  const bgAny = el => getComputedStyle(el).backgroundImage !== 'none' && !el.hasAttribute('data-krok-bg-layer');
   const isImg = el => el.matches(IMG) || bgUrl(el);
   const imgs = el => [...el.querySelectorAll('*')].filter(isImg).filter(n => !n.closest('svg') || n.tagName.toLowerCase() === 'svg');
   const safeFrame = (img, root) => {
@@ -51,9 +52,9 @@ try { (() => {
   function splitBg(el) {
     const cs = getComputedStyle(el),
       all = layers(cs.backgroundImage);
-    const idx = all.map((l, i) => /url\(/.test(l) ? i : -1).filter(i => i >= 0);
+    const idx = all.map((l, i) => i);
     const layer = document.createElement('div');
-    layer.setAttribute('data-om-raster', '');
+    if (all.some(l => /url\(/.test(l))) layer.setAttribute('data-om-raster', '');
     layer.setAttribute('data-krok-bg-layer', '');
     Object.assign(layer.style, {
       position: 'absolute',
@@ -78,11 +79,38 @@ try { (() => {
   }
   function fix() {
     const log = [];
+    // Растр-кадр снимается вместе со всем, что лежит над ним. Если кадр пересекается с любым текстом — растр снимается: картинка уходит обычным <img>.
+    const texts = [...document.querySelectorAll(TXT)].filter(t => t.innerText?.trim() && !t.closest('svg'));
+    const hit = (a, b) => a.left < b.right && b.left < a.right && a.top < b.bottom && b.top < a.bottom;
     document.querySelectorAll('[data-om-raster]').forEach(el => {
+      const r = el.getBoundingClientRect();
+      if (texts.some(t => !el.contains(t) && hit(r, t.getBoundingClientRect()))) {
+        el.removeAttribute('data-om-raster');
+        el.setAttribute('data-krok-no-raster', '');
+        log.push(['растр-кадр под текстом — снят, картинка уходит как <img>', el]);
+      }
+    });
+    document.querySelectorAll('[data-om-raster]').forEach(el => {
+      if (!hasText(el) && el.querySelector('img[data-krok-wave]') && imgs(el).every(i => i.hasAttribute('data-krok-wave'))) {
+        el.removeAttribute('data-om-raster');
+        log.push(['волна — уходит как PNG с прозрачностью', el]);
+        return;
+      }
       if (!hasText(el)) {
         if (!isImg(el) && !imgs(el).length) {
           el.removeAttribute('data-om-raster');
           log.push(['без картинки — снят', el]);
+          return;
+        }
+        const grad = n => !n.matches(IMG) && !n.closest(IMG) && /gradient\(/.test(getComputedStyle(n).backgroundImage);
+        if (!isImg(el) && (grad(el) || [...el.querySelectorAll('*')].some(grad))) {
+          el.removeAttribute('data-om-raster');
+          imgs(el).forEach(i => {
+            let n = i;
+            while (n.parentElement && n.parentElement !== el && !grad(n.parentElement) && ![...n.parentElement.children].some(c => c !== n && (grad(c) || c.querySelector('*') && [...c.querySelectorAll('*')].some(grad)))) n = n.parentElement;
+            n.setAttribute('data-om-raster', '');
+          });
+          log.push(['градиент в растр-кадре — растр перенесён на картинки, градиент остаётся редактируемым', el]);
         }
         return;
       }
@@ -96,7 +124,7 @@ try { (() => {
       if (el.hasAttribute('data-krok-bg-layer') || el.closest('svg') || !hasText(el)) return;
       if (bgUrl(el) && !el.matches(IMG)) {
         splitBg(el);
-        log.push(['фон-картинка под текстом — вынесена в отдельный слой', el]);
+        log.push(['фон-картинка под текстом — вынесен в отдельный слой без текста', el]);
       }
       const cs = getComputedStyle(el);
       if (cs.filter !== 'none' || cs.backdropFilter && cs.backdropFilter !== 'none' || cs.mixBlendMode !== 'normal' || cs.maskImage && cs.maskImage !== 'none' || cs.webkitMaskImage && cs.webkitMaskImage !== 'none') {
@@ -114,7 +142,7 @@ try { (() => {
   // проверка перед экспортом: пустой массив = можно экспортировать
   window.krokExportCheck = () => {
     fix();
-    return [...document.querySelectorAll('[data-om-raster]')].filter(hasText).concat([...document.querySelectorAll('body *')].filter(el => !el.hasAttribute('data-krok-bg-layer') && !el.matches(IMG) && hasText(el) && bgUrl(el)));
+    return [...document.querySelectorAll('[data-om-raster]')].filter(hasText).concat([...document.querySelectorAll('body *')].filter(el => !el.hasAttribute('data-krok-bg-layer') && !el.matches(IMG) && hasText(el) && bgUrl(el))).concat([...document.querySelectorAll('[data-om-raster]')].filter(el => !el.matches(IMG) && !bgUrl(el) && !imgs(el).length)).concat([...document.querySelectorAll('[data-om-raster]')].filter(el => [el, ...el.querySelectorAll('*')].some(n => !n.matches(IMG) && !n.closest(IMG) && /gradient\(/.test(getComputedStyle(n).backgroundImage))));
   };
   window.krokExportGuard = fix;
   const run = () => {
@@ -137,41 +165,138 @@ try { (() => {
 
 // components/backgrounds/SculptureColumn.jsx
 try { (() => {
+const KROK_FILES = {
+  f655: "f655771802e65f75.webp",
+  a9dc: "a9dcb3825a7c583e.webp",
+  d55e: "d55e20c4ed9bd9ba.png",
+  "0188": "0188831af2aff70a.webp",
+  b986: "b986e65758440756.png",
+  "68c7": "68c73b6eebfa6942.png"
+};
+const krokSrc = k => {
+  const l = typeof document !== "undefined" && [...document.querySelectorAll('link[rel="stylesheet"]')].find(n => /styles\.css(\?|$)/.test(n.href));
+  return (l ? new URL("components/backgrounds/assets/", l.href).href : "components/backgrounds/assets/") + KROK_FILES[k];
+};
 // Exact Figma crops from волны.fig. Image keeps native 2400×1345 proportions; the component frame crops it.
 // L: Figma image layer (box + transform). F: Figma fill — [posX%, posY%, sizeX%, sizeY%] (negative sizeX = mirrored fill) or "cover".
-const Layer = ({
-  k,
-  l,
-  t,
-  w,
-  h,
-  m,
-  f
-}) => {
+const useBaked = p => {
+  const [src, setSrc] = React.useState(null);
+  React.useEffect(() => {
+    let off = false;
+    const im = new Image();
+    im.onload = () => {
+      try {
+        const {
+            l,
+            t,
+            w,
+            h,
+            m,
+            f,
+            fw,
+            fh
+          } = p,
+          s = Math.min(2, 2400 / fw),
+          c = document.createElement("canvas");
+        c.width = Math.round(fw * s);
+        c.height = Math.round(fh * s);
+        const x = c.getContext("2d");
+        x.scale(s, s);
+        x.translate(l, t);
+        if (m) x.transform(...m.match(/-?[\d.]+/g).map(Number));
+        x.beginPath();
+        x.rect(0, 0, w, h);
+        x.clip();
+        if (f === "cover") {
+          const k = Math.max(w / im.naturalWidth, h / im.naturalHeight),
+            dw = im.naturalWidth * k,
+            dh = im.naturalHeight * k;
+          x.drawImage(im, (w - dw) / 2, (h - dh) / 2, dw, dh);
+        } else {
+          const [px, py, sx, sy] = f,
+            iw = Math.abs(sx) / 100 * w,
+            ih = sy / 100 * h,
+            L = (w - iw) * px / 100,
+            T = (h - ih) * py / 100;
+          if (sx < 0) {
+            x.translate(L + iw, T);
+            x.scale(-1, 1);
+            x.drawImage(im, 0, 0, iw, ih);
+          } else x.drawImage(im, L, T, iw, ih);
+        }
+        const d = c.toDataURL("image/png");
+        if (!off) setSrc(d);
+      } catch (e) {}
+    };
+    im.src = krokSrc(p.k);
+    return () => {
+      off = true;
+    };
+  }, [p.k, p.l, p.t, p.w, p.h, p.m, String(p.f), p.fw, p.fh]);
+  return src;
+};
+const waveSrc = f => {
+  const l = typeof document !== "undefined" && [...document.querySelectorAll('link[rel="stylesheet"]')].find(n => /styles\.css(\?|$)/.test(n.href));
+  return (l ? new URL("components/backgrounds/assets/waves/", l.href).href : "components/backgrounds/assets/waves/") + f + ".png";
+};
+// Готовые PNG с прозрачным фоном (кроп и зеркало уже применены) — в PPTX уходят как обычная картинка, без фона.
+// Wave is baked into one transparent PNG of the frame size (crop + mirror applied) — exports as a plain PNG, never as a screenshot with background.
+const Layer = p => {
+  const baked = useBaked(p);
+  if (baked) return /*#__PURE__*/React.createElement("img", {
+    src: baked,
+    alt: "",
+    draggable: false,
+    "data-krok-wave": "",
+    style: {
+      position: "absolute",
+      left: 0,
+      top: 0,
+      width: p.fw,
+      height: p.fh,
+      display: "block",
+      maxWidth: "none"
+    }
+  });
+  const {
+    k,
+    l,
+    t,
+    w,
+    h,
+    m,
+    f
+  } = p;
   let img;
-  if (f === "cover") img = /*#__PURE__*/React.createElement("div", {
-    className: "krok-bg-" + k,
+  if (f === "cover") img = /*#__PURE__*/React.createElement("img", {
+    src: krokSrc(k),
+    alt: "",
+    draggable: false,
     style: {
       position: "absolute",
       inset: 0,
-      backgroundSize: "cover",
-      backgroundPosition: "center",
-      backgroundRepeat: "no-repeat"
+      width: "100%",
+      height: "100%",
+      objectFit: "cover",
+      objectPosition: "center",
+      display: "block"
     }
   });else {
     const [px, py, sx, sy] = f,
       iw = Math.abs(sx) / 100 * w,
       ih = sy / 100 * h;
-    img = /*#__PURE__*/React.createElement("div", {
-      className: "krok-bg-" + k,
+    img = /*#__PURE__*/React.createElement("img", {
+      src: krokSrc(k),
+      alt: "",
+      draggable: false,
       style: {
+        display: "block",
+        maxWidth: "none",
         position: "absolute",
         left: (w - iw) * px / 100,
         top: (h - ih) * py / 100,
         width: iw,
         height: ih,
-        backgroundSize: "100% 100%",
-        backgroundRepeat: "no-repeat",
         transform: sx < 0 ? "scaleX(-1)" : undefined
       }
     });
@@ -224,7 +349,7 @@ function SculptureColumn({
   className,
   style
 }) {
-  const p = V[variant] || V["Default"];
+  const vn = V[variant] ? variant : "Default";
   return /*#__PURE__*/React.createElement("div", {
     className: className,
     style: {
@@ -234,48 +359,159 @@ function SculptureColumn({
       overflow: "hidden",
       ...style
     }
-  }, /*#__PURE__*/React.createElement(Layer, p));
+  }, /*#__PURE__*/React.createElement("img", {
+    src: waveSrc("SculptureColumn-" + vn),
+    alt: "",
+    draggable: false,
+    "data-krok-wave": "",
+    style: {
+      position: "absolute",
+      left: 0,
+      top: 0,
+      width: 963,
+      height: 1081,
+      display: "block",
+      maxWidth: "none"
+    }
+  }));
 }
 Object.assign(__ds_scope, { SculptureColumn, __ds_default_components_backgrounds_SculptureColumn_l0ldyp: SculptureColumn });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/backgrounds/SculptureColumn.jsx", error: String((e && e.message) || e) }); }
 
 // components/backgrounds/SculpturePanel.jsx
 try { (() => {
+const KROK_FILES = {
+  f655: "f655771802e65f75.webp",
+  a9dc: "a9dcb3825a7c583e.webp",
+  d55e: "d55e20c4ed9bd9ba.png",
+  "0188": "0188831af2aff70a.webp",
+  b986: "b986e65758440756.png",
+  "68c7": "68c73b6eebfa6942.png"
+};
+const krokSrc = k => {
+  const l = typeof document !== "undefined" && [...document.querySelectorAll('link[rel="stylesheet"]')].find(n => /styles\.css(\?|$)/.test(n.href));
+  return (l ? new URL("components/backgrounds/assets/", l.href).href : "components/backgrounds/assets/") + KROK_FILES[k];
+};
 // Exact Figma crops from волны.fig. Image keeps native 2400×1345 proportions; the component frame crops it.
 // L: Figma image layer (box + transform). F: Figma fill — [posX%, posY%, sizeX%, sizeY%] (negative sizeX = mirrored fill) or "cover".
-const Layer = ({
-  k,
-  l,
-  t,
-  w,
-  h,
-  m,
-  f
-}) => {
+const useBaked = p => {
+  const [src, setSrc] = React.useState(null);
+  React.useEffect(() => {
+    let off = false;
+    const im = new Image();
+    im.onload = () => {
+      try {
+        const {
+            l,
+            t,
+            w,
+            h,
+            m,
+            f,
+            fw,
+            fh
+          } = p,
+          s = Math.min(2, 2400 / fw),
+          c = document.createElement("canvas");
+        c.width = Math.round(fw * s);
+        c.height = Math.round(fh * s);
+        const x = c.getContext("2d");
+        x.scale(s, s);
+        x.translate(l, t);
+        if (m) x.transform(...m.match(/-?[\d.]+/g).map(Number));
+        x.beginPath();
+        x.rect(0, 0, w, h);
+        x.clip();
+        if (f === "cover") {
+          const k = Math.max(w / im.naturalWidth, h / im.naturalHeight),
+            dw = im.naturalWidth * k,
+            dh = im.naturalHeight * k;
+          x.drawImage(im, (w - dw) / 2, (h - dh) / 2, dw, dh);
+        } else {
+          const [px, py, sx, sy] = f,
+            iw = Math.abs(sx) / 100 * w,
+            ih = sy / 100 * h,
+            L = (w - iw) * px / 100,
+            T = (h - ih) * py / 100;
+          if (sx < 0) {
+            x.translate(L + iw, T);
+            x.scale(-1, 1);
+            x.drawImage(im, 0, 0, iw, ih);
+          } else x.drawImage(im, L, T, iw, ih);
+        }
+        const d = c.toDataURL("image/png");
+        if (!off) setSrc(d);
+      } catch (e) {}
+    };
+    im.src = krokSrc(p.k);
+    return () => {
+      off = true;
+    };
+  }, [p.k, p.l, p.t, p.w, p.h, p.m, String(p.f), p.fw, p.fh]);
+  return src;
+};
+const waveSrc = f => {
+  const l = typeof document !== "undefined" && [...document.querySelectorAll('link[rel="stylesheet"]')].find(n => /styles\.css(\?|$)/.test(n.href));
+  return (l ? new URL("components/backgrounds/assets/waves/", l.href).href : "components/backgrounds/assets/waves/") + f + ".png";
+};
+// Готовые PNG с прозрачным фоном (кроп и зеркало уже применены) — в PPTX уходят как обычная картинка, без фона.
+// Wave is baked into one transparent PNG of the frame size (crop + mirror applied) — exports as a plain PNG, never as a screenshot with background.
+const Layer = p => {
+  const baked = useBaked(p);
+  if (baked) return /*#__PURE__*/React.createElement("img", {
+    src: baked,
+    alt: "",
+    draggable: false,
+    "data-krok-wave": "",
+    style: {
+      position: "absolute",
+      left: 0,
+      top: 0,
+      width: p.fw,
+      height: p.fh,
+      display: "block",
+      maxWidth: "none"
+    }
+  });
+  const {
+    k,
+    l,
+    t,
+    w,
+    h,
+    m,
+    f
+  } = p;
   let img;
-  if (f === "cover") img = /*#__PURE__*/React.createElement("div", {
-    className: "krok-bg-" + k,
+  if (f === "cover") img = /*#__PURE__*/React.createElement("img", {
+    src: krokSrc(k),
+    alt: "",
+    draggable: false,
     style: {
       position: "absolute",
       inset: 0,
-      backgroundSize: "cover",
-      backgroundPosition: "center",
-      backgroundRepeat: "no-repeat"
+      width: "100%",
+      height: "100%",
+      objectFit: "cover",
+      objectPosition: "center",
+      display: "block"
     }
   });else {
     const [px, py, sx, sy] = f,
       iw = Math.abs(sx) / 100 * w,
       ih = sy / 100 * h;
-    img = /*#__PURE__*/React.createElement("div", {
-      className: "krok-bg-" + k,
+    img = /*#__PURE__*/React.createElement("img", {
+      src: krokSrc(k),
+      alt: "",
+      draggable: false,
       style: {
+        display: "block",
+        maxWidth: "none",
         position: "absolute",
         left: (w - iw) * px / 100,
         top: (h - ih) * py / 100,
         width: iw,
         height: ih,
-        backgroundSize: "100% 100%",
-        backgroundRepeat: "no-repeat",
         transform: sx < 0 ? "scaleX(-1)" : undefined
       }
     });
@@ -328,7 +564,7 @@ function SculpturePanel({
   className,
   style
 }) {
-  const p = V[variant] || V["Default"];
+  const vn = V[variant] ? variant : "Default";
   return /*#__PURE__*/React.createElement("div", {
     className: className,
     style: {
@@ -338,48 +574,159 @@ function SculpturePanel({
       overflow: "hidden",
       ...style
     }
-  }, /*#__PURE__*/React.createElement(Layer, p));
+  }, /*#__PURE__*/React.createElement("img", {
+    src: waveSrc("SculpturePanel-" + vn),
+    alt: "",
+    draggable: false,
+    "data-krok-wave": "",
+    style: {
+      position: "absolute",
+      left: 0,
+      top: 0,
+      width: 1280,
+      height: 1080,
+      display: "block",
+      maxWidth: "none"
+    }
+  }));
 }
 Object.assign(__ds_scope, { SculpturePanel, __ds_default_components_backgrounds_SculpturePanel_31an6b: SculpturePanel });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/backgrounds/SculpturePanel.jsx", error: String((e && e.message) || e) }); }
 
 // components/backgrounds/SculptureWave.jsx
 try { (() => {
+const KROK_FILES = {
+  f655: "f655771802e65f75.webp",
+  a9dc: "a9dcb3825a7c583e.webp",
+  d55e: "d55e20c4ed9bd9ba.png",
+  "0188": "0188831af2aff70a.webp",
+  b986: "b986e65758440756.png",
+  "68c7": "68c73b6eebfa6942.png"
+};
+const krokSrc = k => {
+  const l = typeof document !== "undefined" && [...document.querySelectorAll('link[rel="stylesheet"]')].find(n => /styles\.css(\?|$)/.test(n.href));
+  return (l ? new URL("components/backgrounds/assets/", l.href).href : "components/backgrounds/assets/") + KROK_FILES[k];
+};
 // Exact Figma crops from волны.fig. Image keeps native 2400×1345 proportions; the component frame crops it.
 // L: Figma image layer (box + transform). F: Figma fill — [posX%, posY%, sizeX%, sizeY%] (negative sizeX = mirrored fill) or "cover".
-const Layer = ({
-  k,
-  l,
-  t,
-  w,
-  h,
-  m,
-  f
-}) => {
+const useBaked = p => {
+  const [src, setSrc] = React.useState(null);
+  React.useEffect(() => {
+    let off = false;
+    const im = new Image();
+    im.onload = () => {
+      try {
+        const {
+            l,
+            t,
+            w,
+            h,
+            m,
+            f,
+            fw,
+            fh
+          } = p,
+          s = Math.min(2, 2400 / fw),
+          c = document.createElement("canvas");
+        c.width = Math.round(fw * s);
+        c.height = Math.round(fh * s);
+        const x = c.getContext("2d");
+        x.scale(s, s);
+        x.translate(l, t);
+        if (m) x.transform(...m.match(/-?[\d.]+/g).map(Number));
+        x.beginPath();
+        x.rect(0, 0, w, h);
+        x.clip();
+        if (f === "cover") {
+          const k = Math.max(w / im.naturalWidth, h / im.naturalHeight),
+            dw = im.naturalWidth * k,
+            dh = im.naturalHeight * k;
+          x.drawImage(im, (w - dw) / 2, (h - dh) / 2, dw, dh);
+        } else {
+          const [px, py, sx, sy] = f,
+            iw = Math.abs(sx) / 100 * w,
+            ih = sy / 100 * h,
+            L = (w - iw) * px / 100,
+            T = (h - ih) * py / 100;
+          if (sx < 0) {
+            x.translate(L + iw, T);
+            x.scale(-1, 1);
+            x.drawImage(im, 0, 0, iw, ih);
+          } else x.drawImage(im, L, T, iw, ih);
+        }
+        const d = c.toDataURL("image/png");
+        if (!off) setSrc(d);
+      } catch (e) {}
+    };
+    im.src = krokSrc(p.k);
+    return () => {
+      off = true;
+    };
+  }, [p.k, p.l, p.t, p.w, p.h, p.m, String(p.f), p.fw, p.fh]);
+  return src;
+};
+const waveSrc = f => {
+  const l = typeof document !== "undefined" && [...document.querySelectorAll('link[rel="stylesheet"]')].find(n => /styles\.css(\?|$)/.test(n.href));
+  return (l ? new URL("components/backgrounds/assets/waves/", l.href).href : "components/backgrounds/assets/waves/") + f + ".png";
+};
+// Готовые PNG с прозрачным фоном (кроп и зеркало уже применены) — в PPTX уходят как обычная картинка, без фона.
+// Wave is baked into one transparent PNG of the frame size (crop + mirror applied) — exports as a plain PNG, never as a screenshot with background.
+const Layer = p => {
+  const baked = useBaked(p);
+  if (baked) return /*#__PURE__*/React.createElement("img", {
+    src: baked,
+    alt: "",
+    draggable: false,
+    "data-krok-wave": "",
+    style: {
+      position: "absolute",
+      left: 0,
+      top: 0,
+      width: p.fw,
+      height: p.fh,
+      display: "block",
+      maxWidth: "none"
+    }
+  });
+  const {
+    k,
+    l,
+    t,
+    w,
+    h,
+    m,
+    f
+  } = p;
   let img;
-  if (f === "cover") img = /*#__PURE__*/React.createElement("div", {
-    className: "krok-bg-" + k,
+  if (f === "cover") img = /*#__PURE__*/React.createElement("img", {
+    src: krokSrc(k),
+    alt: "",
+    draggable: false,
     style: {
       position: "absolute",
       inset: 0,
-      backgroundSize: "cover",
-      backgroundPosition: "center",
-      backgroundRepeat: "no-repeat"
+      width: "100%",
+      height: "100%",
+      objectFit: "cover",
+      objectPosition: "center",
+      display: "block"
     }
   });else {
     const [px, py, sx, sy] = f,
       iw = Math.abs(sx) / 100 * w,
       ih = sy / 100 * h;
-    img = /*#__PURE__*/React.createElement("div", {
-      className: "krok-bg-" + k,
+    img = /*#__PURE__*/React.createElement("img", {
+      src: krokSrc(k),
+      alt: "",
+      draggable: false,
       style: {
+        display: "block",
+        maxWidth: "none",
         position: "absolute",
         left: (w - iw) * px / 100,
         top: (h - ih) * py / 100,
         width: iw,
         height: ih,
-        backgroundSize: "100% 100%",
-        backgroundRepeat: "no-repeat",
         transform: sx < 0 ? "scaleX(-1)" : undefined
       }
     });
@@ -432,7 +779,7 @@ function SculptureWave({
   className,
   style
 }) {
-  const p = V[variant] || V["Default"];
+  const vn = V[variant] ? variant : "Default";
   return /*#__PURE__*/React.createElement("div", {
     className: className,
     style: {
@@ -442,48 +789,159 @@ function SculptureWave({
       overflow: "hidden",
       ...style
     }
-  }, /*#__PURE__*/React.createElement(Layer, p));
+  }, /*#__PURE__*/React.createElement("img", {
+    src: waveSrc("SculptureWave-" + vn),
+    alt: "",
+    draggable: false,
+    "data-krok-wave": "",
+    style: {
+      position: "absolute",
+      left: 0,
+      top: 0,
+      width: 1920,
+      height: 741,
+      display: "block",
+      maxWidth: "none"
+    }
+  }));
 }
 Object.assign(__ds_scope, { SculptureWave, __ds_default_components_backgrounds_SculptureWave_1od4som: SculptureWave });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/backgrounds/SculptureWave.jsx", error: String((e && e.message) || e) }); }
 
 // components/backgrounds/WaveStrip.jsx
 try { (() => {
+const KROK_FILES = {
+  f655: "f655771802e65f75.webp",
+  a9dc: "a9dcb3825a7c583e.webp",
+  d55e: "d55e20c4ed9bd9ba.png",
+  "0188": "0188831af2aff70a.webp",
+  b986: "b986e65758440756.png",
+  "68c7": "68c73b6eebfa6942.png"
+};
+const krokSrc = k => {
+  const l = typeof document !== "undefined" && [...document.querySelectorAll('link[rel="stylesheet"]')].find(n => /styles\.css(\?|$)/.test(n.href));
+  return (l ? new URL("components/backgrounds/assets/", l.href).href : "components/backgrounds/assets/") + KROK_FILES[k];
+};
 // Exact Figma crops from волны.fig. Image keeps native 2400×1345 proportions; the component frame crops it.
 // L: Figma image layer (box + transform). F: Figma fill — [posX%, posY%, sizeX%, sizeY%] (negative sizeX = mirrored fill) or "cover".
-const Layer = ({
-  k,
-  l,
-  t,
-  w,
-  h,
-  m,
-  f
-}) => {
+const useBaked = p => {
+  const [src, setSrc] = React.useState(null);
+  React.useEffect(() => {
+    let off = false;
+    const im = new Image();
+    im.onload = () => {
+      try {
+        const {
+            l,
+            t,
+            w,
+            h,
+            m,
+            f,
+            fw,
+            fh
+          } = p,
+          s = Math.min(2, 2400 / fw),
+          c = document.createElement("canvas");
+        c.width = Math.round(fw * s);
+        c.height = Math.round(fh * s);
+        const x = c.getContext("2d");
+        x.scale(s, s);
+        x.translate(l, t);
+        if (m) x.transform(...m.match(/-?[\d.]+/g).map(Number));
+        x.beginPath();
+        x.rect(0, 0, w, h);
+        x.clip();
+        if (f === "cover") {
+          const k = Math.max(w / im.naturalWidth, h / im.naturalHeight),
+            dw = im.naturalWidth * k,
+            dh = im.naturalHeight * k;
+          x.drawImage(im, (w - dw) / 2, (h - dh) / 2, dw, dh);
+        } else {
+          const [px, py, sx, sy] = f,
+            iw = Math.abs(sx) / 100 * w,
+            ih = sy / 100 * h,
+            L = (w - iw) * px / 100,
+            T = (h - ih) * py / 100;
+          if (sx < 0) {
+            x.translate(L + iw, T);
+            x.scale(-1, 1);
+            x.drawImage(im, 0, 0, iw, ih);
+          } else x.drawImage(im, L, T, iw, ih);
+        }
+        const d = c.toDataURL("image/png");
+        if (!off) setSrc(d);
+      } catch (e) {}
+    };
+    im.src = krokSrc(p.k);
+    return () => {
+      off = true;
+    };
+  }, [p.k, p.l, p.t, p.w, p.h, p.m, String(p.f), p.fw, p.fh]);
+  return src;
+};
+const waveSrc = f => {
+  const l = typeof document !== "undefined" && [...document.querySelectorAll('link[rel="stylesheet"]')].find(n => /styles\.css(\?|$)/.test(n.href));
+  return (l ? new URL("components/backgrounds/assets/waves/", l.href).href : "components/backgrounds/assets/waves/") + f + ".png";
+};
+// Готовые PNG с прозрачным фоном (кроп и зеркало уже применены) — в PPTX уходят как обычная картинка, без фона.
+// Wave is baked into one transparent PNG of the frame size (crop + mirror applied) — exports as a plain PNG, never as a screenshot with background.
+const Layer = p => {
+  const baked = useBaked(p);
+  if (baked) return /*#__PURE__*/React.createElement("img", {
+    src: baked,
+    alt: "",
+    draggable: false,
+    "data-krok-wave": "",
+    style: {
+      position: "absolute",
+      left: 0,
+      top: 0,
+      width: p.fw,
+      height: p.fh,
+      display: "block",
+      maxWidth: "none"
+    }
+  });
+  const {
+    k,
+    l,
+    t,
+    w,
+    h,
+    m,
+    f
+  } = p;
   let img;
-  if (f === "cover") img = /*#__PURE__*/React.createElement("div", {
-    className: "krok-bg-" + k,
+  if (f === "cover") img = /*#__PURE__*/React.createElement("img", {
+    src: krokSrc(k),
+    alt: "",
+    draggable: false,
     style: {
       position: "absolute",
       inset: 0,
-      backgroundSize: "cover",
-      backgroundPosition: "center",
-      backgroundRepeat: "no-repeat"
+      width: "100%",
+      height: "100%",
+      objectFit: "cover",
+      objectPosition: "center",
+      display: "block"
     }
   });else {
     const [px, py, sx, sy] = f,
       iw = Math.abs(sx) / 100 * w,
       ih = sy / 100 * h;
-    img = /*#__PURE__*/React.createElement("div", {
-      className: "krok-bg-" + k,
+    img = /*#__PURE__*/React.createElement("img", {
+      src: krokSrc(k),
+      alt: "",
+      draggable: false,
       style: {
+        display: "block",
+        maxWidth: "none",
         position: "absolute",
         left: (w - iw) * px / 100,
         top: (h - ih) * py / 100,
         width: iw,
         height: ih,
-        backgroundSize: "100% 100%",
-        backgroundRepeat: "no-repeat",
         transform: sx < 0 ? "scaleX(-1)" : undefined
       }
     });
@@ -536,7 +994,7 @@ function WaveStrip({
   className,
   style
 }) {
-  const p = V[variant] || V["Variant7"];
+  const vn = V[variant] ? variant : "Variant7";
   return /*#__PURE__*/React.createElement("div", {
     className: className,
     style: {
@@ -546,7 +1004,21 @@ function WaveStrip({
       overflow: "hidden",
       ...style
     }
-  }, /*#__PURE__*/React.createElement(Layer, p));
+  }, /*#__PURE__*/React.createElement("img", {
+    src: waveSrc("WaveStrip-" + vn),
+    alt: "",
+    draggable: false,
+    "data-krok-wave": "",
+    style: {
+      position: "absolute",
+      left: 0,
+      top: 0,
+      width: 1920,
+      height: 359,
+      display: "block",
+      maxWidth: "none"
+    }
+  }));
 }
 Object.assign(__ds_scope, { WaveStrip, __ds_default_components_backgrounds_WaveStrip_p8iwtd: WaveStrip });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/backgrounds/WaveStrip.jsx", error: String((e && e.message) || e) }); }
@@ -568,6 +1040,18 @@ const PHOTO_SHADE = "linear-gradient(224.666deg, rgba(0,0,0,0) -9.23%, rgb(0,7,6
 const PANEL_SHADE = "linear-gradient(213.303deg, rgba(2,57,50,0) 6.77%, rgb(2,57,50) 87.26%)";
 const RAIL = "M 40 672 C 40 695.156 56.397 714.481 78.214 719 L 1924.5 719 L 1924.5 721 L 78.214 721 C 56.397 725.519 40 744.844 40 768 L 40 1080 L 0 1080 L 0 0 L 40 0 L 40 672 Z";
 const STAR = "M 48 96 C 48 69.49 26.51 48 0 48 C 26.51 48 48 26.51 48 0 C 48 26.51 69.49 48 96 48 C 69.49 48 48 69.49 48 96 Z";
+const KROK_FILES = {
+  f655: "f655771802e65f75.webp",
+  a9dc: "a9dcb3825a7c583e.webp",
+  d55e: "d55e20c4ed9bd9ba.png",
+  "0188": "0188831af2aff70a.webp",
+  b986: "b986e65758440756.png",
+  "68c7": "68c73b6eebfa6942.png"
+};
+const krokSrc = k => {
+  const l = typeof document !== "undefined" && [...document.querySelectorAll('link[rel="stylesheet"]')].find(n => /styles\.css(\?|$)/.test(n.href));
+  return (l ? new URL("components/backgrounds/assets/", l.href).href : "components/backgrounds/assets/") + KROK_FILES[k];
+};
 const abs = s => ({
   position: "absolute",
   ...s
@@ -602,32 +1086,56 @@ const Shade = ({
     transformOrigin: "0 0"
   })
 });
+// Фото/волна — всегда <img> (не CSS-фон), чтобы при экспорте картинка шла отдельно и с прозрачностью.
 const Img = ({
   k,
   box,
-  bg,
+  bg = {},
   flipX,
   photo
-}) => /*#__PURE__*/React.createElement("div", {
-  style: abs({
-    ...box,
-    overflow: "hidden",
-    transformOrigin: "0 0"
-  })
-}, /*#__PURE__*/React.createElement("div", {
-  className: photo ? undefined : "krok-bg-" + k,
-  style: abs({
+}) => {
+  const W = box.width,
+    H = box.height,
+    sz = String(bg.backgroundSize || "cover"),
+    m = sz.match(/([\d.]+)%\s+([\d.]+)%/);
+  let st = {
+    position: "absolute",
     inset: 0,
-    backgroundRepeat: "no-repeat",
-    ...bg,
-    ...(photo ? {
-      backgroundImage: "url(" + photo + ")",
-      backgroundSize: "cover",
-      backgroundPosition: "center"
-    } : null),
-    transform: flipX ? "scaleX(-1)" : undefined
-  })
-}));
+    width: "100%",
+    height: "100%",
+    objectFit: "cover",
+    objectPosition: "center"
+  };
+  if (m && !photo) {
+    const iw = +m[1] / 100 * W,
+      ih = +m[2] / 100 * H,
+      pp = String(bg.backgroundPosition || "50% 50%").match(/([\d.]+)%\s+([\d.]+)%/) || [0, 50, 50];
+    st = {
+      position: "absolute",
+      left: (W - iw) * pp[1] / 100,
+      top: (H - ih) * pp[2] / 100,
+      width: iw,
+      height: ih
+    };
+  }
+  return /*#__PURE__*/React.createElement("div", {
+    style: abs({
+      ...box,
+      overflow: "hidden",
+      transformOrigin: "0 0"
+    })
+  }, /*#__PURE__*/React.createElement("img", {
+    src: photo || krokSrc(k),
+    alt: "",
+    draggable: false,
+    style: {
+      display: "block",
+      maxWidth: "none",
+      ...st,
+      transform: flipX ? "scaleX(-1)" : undefined
+    }
+  }));
+};
 const Rail = ({
   flip
 }) => /*#__PURE__*/React.createElement("svg", {
@@ -673,15 +1181,17 @@ const WaveRight = () => /*#__PURE__*/React.createElement("div", {
     transform: "matrix(1,0,0,-1,0,741)",
     transformOrigin: "0 0"
   })
-}, /*#__PURE__*/React.createElement("div", {
-  className: "krok-bg-b986",
+}, /*#__PURE__*/React.createElement("img", {
+  src: krokSrc("b986"),
+  alt: "",
+  draggable: false,
   style: abs({
+    display: "block",
+    maxWidth: "none",
     left: (1920 - 2231.96) * 0.6741,
     top: (741 - 1250.88) * 0.83341,
     width: 2231.96,
     height: 1250.88,
-    backgroundSize: "100% 100%",
-    backgroundRepeat: "no-repeat",
     transform: "scaleX(-1)"
   })
 }));
@@ -908,7 +1418,7 @@ const V = {
       top: -306,
       transform: "none"
     }))),
-    image: o => o.sculpture ? P11(/*#__PURE__*/React.createElement(WavePanel, {
+    image: o => o.sculpture !== false ? P11(/*#__PURE__*/React.createElement(WavePanel, {
       variant: o.panelWave || "Variant2",
       left: -316,
       top: -35,
@@ -970,7 +1480,7 @@ const V = {
 };
 function SlideBackground({
   variant = "Default",
-  sculpture = true,
+  sculpture,
   wave = "Default",
   panelWave,
   strip,
@@ -999,7 +1509,18 @@ function SlideBackground({
       backgroundColor: show("base") ? v.bg : "transparent",
       ...style
     }
-  }, show("base") && v.base && v.base(o), show("image") && v.image && v.image(o), show("over") && v.over && v.over(o), children != null && /*#__PURE__*/React.createElement("div", {
+  }, show("base") && v.base && v.base(o), show("image") && v.image && /*#__PURE__*/React.createElement("div", {
+    "data-krok-wave-frame": "",
+    style: {
+      position: "absolute",
+      left: 0,
+      top: 0,
+      width: 1920,
+      height: 1080,
+      overflow: "hidden",
+      pointerEvents: "none"
+    }
+  }, v.image(o)), show("over") && v.over && v.over(o), children != null && /*#__PURE__*/React.createElement("div", {
     style: {
       position: "absolute",
       inset: 0
@@ -1824,23 +2345,26 @@ function ResultItem(_p = {}) {
       fontSize: 24,
       lineHeight: 1.2000000476837158,
       color: "rgb(235,239,243)",
-      flexShrink: 0,
-      alignSelf: "stretch"
+      flexShrink: 0
     }
-  }, props.text1 ?? "Интегрированы системы телефонии, ВКС и позиционирования мобильных устройств\r"));
+  }, props.text1 ?? "Интегрированы системы телефонии, ВКС и позиционирования мобильных устройств"));
 }
 Object.assign(__ds_scope, { ResultItem, __ds_default_components_cards_ResultItem_1xm8u84: ResultItem });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/cards/ResultItem.jsx", error: String((e && e.message) || e) }); }
 
 // components/cards/CaseCard.jsx
 try { (() => {
-// figma node: 0:118 Frame 2087327166
+const DEFAULT_RESULTS = ["Интегрированы системы телефонии, ВКС и позиционирования мобильных устройств", "Развернута Wi-Fi инфраструктура на базе Maipu для складов по всей России с сегментацией доступа и сертификатной аутентификацией ТСД", "Обеспечено стабильное покрытие и непрерывная работа терминалов сбора данных"];
+
+// figma node: 4:127 "Property 1=4, Property 2=Frame 2087327166" (up.fig)
 function CaseCard(_p = {}) {
   const props = _p;
+  const results = props.results ?? DEFAULT_RESULTS;
   return /*#__PURE__*/React.createElement("div", {
     className: props.className,
     style: {
-      width: 876,
+      width: 1120,
+      height: 630,
       overflow: "hidden",
       borderRadius: 48,
       backgroundColor: "rgb(255,255,255)",
@@ -1857,70 +2381,58 @@ function CaseCard(_p = {}) {
   }, /*#__PURE__*/React.createElement("div", {
     style: {
       position: "relative",
+      width: 622,
       display: "flex",
       flexDirection: "column",
       gap: 24,
       alignItems: "flex-start",
-      flexWrap: "nowrap",
       flexShrink: 0
     }
   }, /*#__PURE__*/React.createElement("span", {
     style: {
       position: "relative",
-      width: 378,
+      width: 407,
       fontFamily: "var(--font-wide)",
       fontWeight: 500,
       fontSize: 24,
-      lineHeight: 1.2000000476837158,
+      lineHeight: 1.2,
       color: "rgb(0,197,115)",
       flexShrink: 0
     }
   }, props.text1 ?? "Аутсорсинг ИТ-специалистов в энергосбытовой компании"), /*#__PURE__*/React.createElement("span", {
     style: {
       position: "relative",
-      width: 362,
+      alignSelf: "stretch",
       fontFamily: "var(--font-normal)",
       fontWeight: 400,
       fontSize: 24,
-      lineHeight: 1.2000000476837158,
+      lineHeight: 1.2,
       color: "rgb(8,44,49)",
       flexShrink: 0,
-      whiteSpace: "pre-wrap"
+      whiteSpace: "pre-line"
     }
-  }, props.text2 ?? "После ухода зарубежного вендора была реализована замена Wi-Fi инфраструктуры на складских комплексах по всей России без остановки операционных процессов.\r\nЗа 3 недели выполнено радиообследование, радиопланирование и проектирование сети с учетом сложной складской среды: высокие стеллажи, длинные пролеты и нестабильные условия распространения сигнала.\r")), /*#__PURE__*/React.createElement("div", {
+  }, props.text2 ?? "После ухода зарубежного вендора была реализована замена Wi-Fi инфраструктуры на складских комплексах по всей России без остановки операционных процессов.\nЗа 3 недели выполнено радиообследование, радиопланирование и проектирование сети с учетом сложной складской среды: высокие стеллажи, длинные пролеты и нестабильные условия распространения сигнала.")), /*#__PURE__*/React.createElement("div", {
     style: {
       position: "relative",
+      width: 426,
       display: "flex",
       flexDirection: "column",
       gap: 16,
       justifyContent: "center",
       alignItems: "flex-start",
-      flexWrap: "nowrap",
       flexShrink: 0,
       alignSelf: "stretch"
     }
-  }, /*#__PURE__*/React.createElement(__ds_scope.ResultItem, {
+  }, results.map((t, i) => /*#__PURE__*/React.createElement(__ds_scope.ResultItem, {
+    key: i,
+    text1: t,
     style: {
       position: "relative",
       width: 426,
+      minHeight: 164,
       flexShrink: 0
     }
-  }), /*#__PURE__*/React.createElement(__ds_scope.ResultItem, {
-    style: {
-      position: "relative",
-      width: 426,
-      height: 222,
-      flexShrink: 0
-    },
-    text1: "Развернута Wi-Fi инфраструктура на базе Maipu для складов по всей России с сегментацией доступа и сертификатной аутентификацией ТСД"
-  }), /*#__PURE__*/React.createElement(__ds_scope.ResultItem, {
-    style: {
-      position: "relative",
-      width: 426,
-      flexShrink: 0
-    },
-    text1: "Обеспечено стабильное покрытие и непрерывная работа терминалов сбора данных"
-  })));
+  }))));
 }
 Object.assign(__ds_scope, { CaseCard, __ds_default_components_cards_CaseCard_13bao4s: CaseCard });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/cards/CaseCard.jsx", error: String((e && e.message) || e) }); }
@@ -2725,6 +3237,7 @@ if (typeof window !== 'undefined' && !window.krokExportCheck) {
     const TXT = 'span,p,h1,h2,h3,h4,h5,h6,li,ul,ol,a,button,label,td,th';
     const hasText = el => !!el.innerText?.trim() || !!el.querySelector(TXT);
     const bgUrl = el => /url\(/.test(getComputedStyle(el).backgroundImage);
+    const bgAny = el => getComputedStyle(el).backgroundImage !== 'none';
     const isImg = el => el.matches(IMG) || bgUrl(el);
     const imgs = el => [...el.querySelectorAll('*')].filter(isImg).filter(n => !n.closest('svg') || n.tagName.toLowerCase() === 'svg');
     const safeFrame = (img, root) => {
@@ -2755,9 +3268,9 @@ if (typeof window !== 'undefined' && !window.krokExportCheck) {
     function splitBg(el) {
       const cs = getComputedStyle(el),
         all = layers(cs.backgroundImage);
-      const idx = all.map((l, i) => /url\(/.test(l) ? i : -1).filter(i => i >= 0);
+      const idx = all.map((l, i) => i);
       const layer = document.createElement('div');
-      layer.setAttribute('data-om-raster', '');
+      if (all.some(l => /url\(/.test(l))) layer.setAttribute('data-om-raster', '');
       layer.setAttribute('data-krok-bg-layer', '');
       Object.assign(layer.style, {
         position: 'absolute',
@@ -2782,11 +3295,38 @@ if (typeof window !== 'undefined' && !window.krokExportCheck) {
     }
     function fix() {
       const log = [];
+      // Растр-кадр снимается вместе со всем, что лежит над ним. Если кадр пересекается с любым текстом — растр снимается: картинка уходит обычным <img>.
+      const texts = [...document.querySelectorAll(TXT)].filter(t => t.innerText?.trim() && !t.closest('svg'));
+      const hit = (a, b) => a.left < b.right && b.left < a.right && a.top < b.bottom && b.top < a.bottom;
       document.querySelectorAll('[data-om-raster]').forEach(el => {
+        const r = el.getBoundingClientRect();
+        if (texts.some(t => !el.contains(t) && hit(r, t.getBoundingClientRect()))) {
+          el.removeAttribute('data-om-raster');
+          el.setAttribute('data-krok-no-raster', '');
+          log.push(['растр-кадр под текстом — снят, картинка уходит как <img>', el]);
+        }
+      });
+      document.querySelectorAll('[data-om-raster]').forEach(el => {
+        if (!hasText(el) && el.querySelector('img[data-krok-wave]') && imgs(el).every(i => i.hasAttribute('data-krok-wave'))) {
+          el.removeAttribute('data-om-raster');
+          log.push(['волна — уходит как PNG с прозрачностью', el]);
+          return;
+        }
         if (!hasText(el)) {
           if (!isImg(el) && !imgs(el).length) {
             el.removeAttribute('data-om-raster');
             log.push(['без картинки — снят', el]);
+            return;
+          }
+          const grad = n => !n.matches(IMG) && !n.closest(IMG) && /gradient\(/.test(getComputedStyle(n).backgroundImage);
+          if (!isImg(el) && (grad(el) || [...el.querySelectorAll('*')].some(grad))) {
+            el.removeAttribute('data-om-raster');
+            imgs(el).forEach(i => {
+              let n = i;
+              while (n.parentElement && n.parentElement !== el && !grad(n.parentElement) && ![...n.parentElement.children].some(c => c !== n && (grad(c) || c.querySelector('*') && [...c.querySelectorAll('*')].some(grad)))) n = n.parentElement;
+              n.setAttribute('data-om-raster', '');
+            });
+            log.push(['градиент в растр-кадре — растр перенесён на картинки, градиент остаётся редактируемым', el]);
           }
           return;
         }
@@ -2798,9 +3338,9 @@ if (typeof window !== 'undefined' && !window.krokExportCheck) {
       });
       document.querySelectorAll('body *').forEach(el => {
         if (el.hasAttribute('data-krok-bg-layer') || el.closest('svg') || !hasText(el)) return;
-        if (bgUrl(el) && !el.matches(IMG)) {
+        if (bgAny(el) && !el.matches(IMG)) {
           splitBg(el);
-          log.push(['фон-картинка под текстом — вынесена в отдельный слой', el]);
+          log.push(['фон (картинка или градиент) под текстом — вынесен в отдельный слой без текста', el]);
         }
         const cs = getComputedStyle(el);
         if (cs.filter !== 'none' || cs.backdropFilter && cs.backdropFilter !== 'none' || cs.mixBlendMode !== 'normal' || cs.maskImage && cs.maskImage !== 'none' || cs.webkitMaskImage && cs.webkitMaskImage !== 'none') {
@@ -2818,7 +3358,7 @@ if (typeof window !== 'undefined' && !window.krokExportCheck) {
     // проверка перед экспортом: пустой массив = можно экспортировать
     window.krokExportCheck = () => {
       fix();
-      return [...document.querySelectorAll('[data-om-raster]')].filter(hasText).concat([...document.querySelectorAll('body *')].filter(el => !el.hasAttribute('data-krok-bg-layer') && !el.matches(IMG) && hasText(el) && bgUrl(el)));
+      return [...document.querySelectorAll('[data-om-raster]')].filter(hasText).concat([...document.querySelectorAll('body *')].filter(el => !el.hasAttribute('data-krok-bg-layer') && !el.matches(IMG) && hasText(el) && bgAny(el)));
     };
     window.krokExportGuard = fix;
     const run = () => {

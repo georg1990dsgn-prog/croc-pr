@@ -18,7 +18,7 @@ export type SlideBackgroundVariant =
 export interface SlideBackgroundProps {
   /** Figma variant name (Property 1). Default "Default". */
   variant?: SlideBackgroundVariant;
-  /** Variant11: show the sculpture photo in the panel. false = gradient panel only (лого.fig, фрейм «14»). Default true. */
+    /** Variant11: волна-скульптура в панели (по «фон_новыф.fig», фрейм «40»). false = только градиентная панель. Default true. */
   sculpture?: boolean;
   /** Variant6: SculptureWave crop for the top panel. "right" = кольцо справа от x=800, отражено (закрывающий слайд, фрейм «32»). Default "Default". */
   wave?: "Default" | "Variant2" | "Variant3" | "right";

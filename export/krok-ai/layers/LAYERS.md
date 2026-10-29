@@ -33,7 +33,6 @@
 | logo-1 | `panel-right730_base` | `panel-right730_wave-2` → 1, 3 (или без волны) | — |
 | bento-3, data-1, speakers-2 | `strip-top_base` | `strip-top_wave-2` → 1, 3 | — |
 | bento-4 | `strip-bottom_base` | `strip-bottom_wave-2` → 1, 3 | — |
-| bento-7 | `panel-right640_base` | `panel-right640_wave-1` → 2, 3 | — |
 
 Слайды на сплошном фоне собираются без слоёв: contents-1 и data-4 — заливка #023932, остальные светлые — #EBEFF3.
 
